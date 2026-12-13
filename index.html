@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Go'zalxon — CV</title>
+<meta name="claude:search" content="A student CV page in soft pastels, in English and Uzbek. A crown of springy ringlets bounces when touched, a paper plane flies toward a dream as you scroll, and a button bursts into curly confetti with a kind wish.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,100,1;1,9..144,300..700,100,1&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--petal:#fbeef5;--milk:#fffafc;--plum:#3f2149;--rose:#d9628f;--lilac:#c9b8f2;--butter:#ffe3a1;--mint:#c4ead9;
+--serif:"Fraunces",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--petal);color:var(--plum);font:400 17px/1.65 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1.05}
+h2{font-size:clamp(2.1rem,6vw,3.4rem);font-weight:500;margin-bottom:28px}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:24px}
+section{padding:80px 0}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.ph{text-decoration:underline dashed var(--rose);text-decoration-thickness:1.5px;text-underline-offset:5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;z-index:9;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:4px;align-items:center;padding:6px;border-radius:99px;background:rgba(255,250,252,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #fff;box-shadow:0 8px 30px rgba(120,60,130,.14);white-space:nowrap}
+nav a{color:var(--plum);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:.92rem;font-weight:500}
+nav a:hover{background:var(--lilac)}
+nav button{border:0;background:var(--plum);color:#fff;border-radius:99px;padding:7px 14px;font:600 .85rem Figtree,sans-serif;cursor:pointer}
+@media(max-width:560px){nav a{padding:6px 7px;font-size:.8rem}nav button{padding:6px 10px}}
+</style>
+<nav>
+  <a href="#about" data-uz="Men haqimda">About</a>
+  <a href="#path" data-uz="Ta'lim">Studies</a>
+  <a href="#skills" data-uz="Mahorat">Skills</a>
+  <a href="#contact" data-uz="Aloqa">Contact</a>
+  <button id="lang" type="button" aria-label="O'zbek tiliga o'tish">UZ</button>
+</nav>
+
+<style>
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 16px 40px;position:relative;
+background:radial-gradient(60% 45% at 15% 20%,#e3d8ff 0,transparent 70%),radial-gradient(55% 45% at 88% 30%,#ffd9e6 0,transparent 70%),radial-gradient(60% 40% at 50% 100%,#fff0c9 0,transparent 70%)}
+#curls{width:min(560px,96vw);height:auto;touch-action:pan-y;display:block}
+#curls path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.mono{font:italic 300 120px var(--serif);fill:var(--plum)}
+h1{font-size:clamp(3.6rem,15vw,9rem);font-weight:600;letter-spacing:-.02em;margin-top:-12px}
+.tag{font:italic 400 clamp(1.35rem,4vw,1.9rem) var(--serif);margin-top:14px}
+.hint{font-size:.85rem;opacity:.65;margin-top:18px}
+</style>
+<header class="hero">
+  <svg id="curls" viewBox="0 0 600 500" role="img" aria-label="A crown of curls">
+    <circle cx="300" cy="230" r="112" fill="#fffafc"/>
+    <text class="mono" x="300" y="268" text-anchor="middle">G</text>
+    <g id="strands"></g>
+  </svg>
+  <h1>Go'zalxon</h1>
+  <p class="tag" data-uz="Shunchaki yaxshi inson">Simply a good person</p>
+  <p class="hint" data-uz="Jingalaklarga tegib ko'ring">Touch the curls</p>
+</header>
+
+<style>
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+.about p{font-size:1.2rem;max-width:52ch}
+.facts{background:var(--milk);border-radius:48% 52% 45% 55%/55% 48% 52% 45%;padding:64px 40px;text-align:center;box-shadow:0 24px 60px rgba(120,60,130,.13)}
+.facts dt{font-size:.9rem;opacity:.65}
+.facts dd{font:500 1.35rem var(--serif);margin-bottom:14px}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:32px}}
+</style>
+<section id="about" class="wrap">
+  <h2 data-uz="Men haqimda">About me</h2>
+  <div class="about">
+    <p data-uz="Salom! Men Go'zalxonman. Shunchaki jim yashashni hohlaydigan inson va eng yaxshi dugona. Ismimga yarasha go'zal qiz.">Hi! I'm Go'zalxon. Someone who simply wants to live quietly, and the best of friends. A beautiful girl, just like my name says.</p>
+    <dl class="facts">
+      <dt data-uz="Shahar">City</dt><dd data-uz="Urganch">Urgench</dd>
+      <dt data-uz="Tillar">Languages</dt><dd data-uz="O'zbek, ingliz">Uzbek, English</dd>
+      <dt data-uz="Orzu">Dream</dt><dd>Abroad</dd>
+    </dl>
+  </div>
+</section>
+
+<style>
+.path{list-style:none;position:relative;padding-left:64px}
+.path::before{content:"";position:absolute;left:4px;top:0;bottom:0;width:32px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='44'%3E%3Cpath d='M16 0C36 10 30 34 16 32S6 14 16 22s6 18 0 22' fill='none' stroke='%23d9628f' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") repeat-y}
+.path li{background:var(--milk);border-radius:28px;padding:24px 28px;margin-bottom:22px;max-width:640px}
+.path time{color:#a83565;font-weight:600}
+.path h3{font-size:1.6rem;font-weight:500;margin:4px 0 6px}
+</style>
+<section id="path" class="wrap">
+  <h2 data-uz="Ta'lim yo'lim">Where I study</h2>
+  <ol class="path">
+    <li><time datetime="2026">2026 – 2027</time><h3 data-uz="UrDU akademik litseyi">Academic Lyceum of Urgench State University</h3><p data-uz="Xorijiy til (ingliz) yo'nalishi">Foreign languages: English</p></li>
+  </ol>
+</section>
+
+<style>
+.bubbles{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;list-style:none}
+.bubbles li{font:500 clamp(1.15rem,3vw,1.7rem) var(--serif);padding:18px 32px;border-radius:99px;background:var(--lilac);animation:bob 6s ease-in-out infinite}
+.bubbles li:nth-child(3n+2){background:var(--butter);animation-delay:-2s}
+.bubbles li:nth-child(3n){background:var(--mint);animation-delay:-4s}
+.bubbles li:nth-child(4){background:#ffc9da}
+@keyframes bob{50%{transform:translateY(-9px) rotate(1.5deg)}}
+.note{text-align:center;margin-top:28px;font-size:.95rem}
+</style>
+<section id="skills" class="wrap">
+  <h2 style="text-align:center" data-uz="Mahoratlarim">My skills</h2>
+  <ul class="bubbles">
+    <li data-uz="Tez o'rganish">Fast learning</li>
+    <li data-uz="Ijodkorlik">Creativity</li>
+    <li data-uz="Kompyuter savodxonligi">Computer literacy</li>
+    <li data-uz="Ingliz tili">English</li>
+    <li data-uz="Matematika">Maths</li>
+  </ul>
+</section>
+
+<style>
+.dream{text-align:center}
+.sky{position:relative;background:linear-gradient(160deg,#e9e0ff,#ffe3ee 55%,#fff0cc);border-radius:44px;padding:20px 8px;box-shadow:0 24px 60px rgba(120,60,130,.13)}
+.sky svg{display:block;width:100%;height:auto;overflow:visible}
+.sky text{font:600 34px var(--serif);fill:var(--plum)}
+@media(max-width:600px){.sky text{font-size:52px}}
+</style>
+<section class="wrap dream">
+  <h2 data-uz="Orzum sari">On the way to my dream</h2>
+  <div class="sky">
+    <svg viewBox="0 0 900 340" role="img" aria-label="A paper plane flying from Urgench to Abroad">
+      <path id="route" d="M80 260C190 270 250 150 320 150S390 250 330 250 300 120 450 100 620 210 570 225 520 110 660 80 780 100 815 75" fill="none" stroke="#d9628f" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14"/>
+      <circle cx="80" cy="260" r="11" fill="#3f2149"/><circle cx="815" cy="75" r="11" fill="#d9628f"/>
+      <text x="40" y="320" data-uz="Urganch">Urgench</text><text x="860" y="44" text-anchor="end">Abroad</text>
+      <g id="plane" transform="translate(80 260)"><path d="M34 0L-24-22L-12 0L-24 22Z" fill="#fff" stroke="#3f2149" stroke-width="3" stroke-linejoin="round"/><path d="M-12 0H34" stroke="#3f2149" stroke-width="2.5"/></g>
+    </svg>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--plum);color:#fff;border-radius:50% 50% 0 0/90px 90px 0 0;text-align:center;padding:110px 24px 50px}
+.contact p{max-width:40ch;margin:0 auto 28px}
+.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.links a,#gift{border:0;cursor:pointer;text-decoration:none;font:600 1rem Figtree,sans-serif;color:var(--plum);background:var(--butter);padding:14px 26px;border-radius:99px;transition:transform .3s cubic-bezier(.3,2,.5,1)}
+.links a{background:var(--lilac)}
+.links .by{background:var(--butter)}
+.links a:hover,#gift:hover{transform:scale(1.07)}
+#gift{background:#ffc9da;font-size:1.15rem;padding:18px 36px}
+#wish{font:italic 400 1.6rem/1.4 var(--serif);max-width:28ch;margin:26px auto;min-height:4.4em}
+#party{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+footer{margin-top:60px;font-size:.85rem;opacity:.7}
+</style>
+<section id="contact" class="contact">
+  <h2 data-uz="Sizga kichik syurpriz bor">There's a little surprise for you</h2>
+  <button type="button" id="gift" data-uz="Syurprizni ochish">Open the surprise</button>
+  <p id="wish" role="status" aria-live="polite"></p>
+  <div class="links">
+    <a href="https://t.me/ShoxaCoder" target="_blank" rel="noopener">Telegram</a>
+    <a class="by" href="https://shohjahon.cv" target="_blank" rel="noopener" data-uz="Sayt muallifi">Site creator</a>
+  </div>
+  <footer>gozalxon.cv</footer>
+</section>
+<canvas id="party" aria-hidden="true"></canvas>
+
+<script>
+(()=>{
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Til almashtirish
+const items=[...document.querySelectorAll('[data-uz]')].map(el=>({el,en:el.textContent,uz:el.dataset.uz}));
+let lang='en';const btn=document.getElementById('lang');
+function setLang(l){lang=l;items.forEach(i=>i.el.textContent=i[l]);document.documentElement.lang=l;
+btn.textContent=l==='uz'?'EN':'UZ';btn.setAttribute('aria-label',l==='uz'?'Switch to English':"O'zbek tiliga o'tish");
+try{localStorage.setItem('gz-lang2',l)}catch(e){}}
+btn.onclick=()=>setLang(lang==='uz'?'en':'uz');
+try{if(localStorage.getItem('gz-lang2')==='uz')setLang('uz')}catch(e){}
+// Syurpriz
+const wishes={en:["Go'zalxon, may your road abroad be bright and easy.","The world is lucky to have a friend like you.","Stay as lovely as your name, and keep smiling."],
+uz:["Go'zalxon, xorijga boradigan yo'ling ochiq va oson bo'lsin.","Senday dugonasi borlar juda omadli.","Ismingdek go'zal bo'lib qol, doim kulib yur."]};
+const wish=document.getElementById('wish'),gift=document.getElementById('gift'),cv=document.getElementById('party'),cx=cv.getContext('2d');
+let shown=-1,bits=[],partying=false;
+const tell=()=>{wish.textContent=shown<0?'':wishes[lang][shown]};
+btn.addEventListener('click',()=>{tell();fly()});
+gift.onclick=()=>{shown=(shown+1)%3;tell();if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const d=devicePixelRatio||1,b=gift.getBoundingClientRect();cv.width=innerWidth*d;cv.height=innerHeight*d;cx.setTransform(d,0,0,d,0,0);
+  for(let i=0;i<110;i++){const a=Math.random()*6.283,v=3+Math.random()*9;bits.push({x:b.left+b.width/2,y:b.top+b.height/2,vx:Math.cos(a)*v,vy:Math.sin(a)*v-6,r:5+Math.random()*7,q:Math.random()*6,w:(Math.random()-.5)*.3,c:['#ff8fb4','#c9b8f2','#ffe3a1','#c4ead9','#fff'][i%5],life:130})}
+  if(!partying){partying=true;requestAnimationFrame(rain)}};
+function rain(){cx.clearRect(0,0,innerWidth,innerHeight);
+  bits=bits.filter(p=>--p.life>0);
+  for(const p of bits){p.vy+=.2;p.vx*=.98;p.vy*=.98;p.x+=p.vx;p.y+=p.vy;p.q+=p.w;
+    cx.save();cx.translate(p.x,p.y);cx.rotate(p.q);cx.globalAlpha=Math.min(1,p.life/30);cx.strokeStyle=p.c;cx.lineWidth=3;cx.lineCap='round';cx.beginPath();
+    for(let t=0;t<=30;t++){const u=t/30*12.566,X=t/30*p.r*3+Math.cos(u)*p.r*.5,Y=Math.sin(u)*p.r*.6;t?cx.lineTo(X,Y):cx.moveTo(X,Y)}
+    cx.stroke();cx.restore()}
+  partying=bits.length>0;if(partying)requestAnimationFrame(rain);else cx.clearRect(0,0,innerWidth,innerHeight)}
+// Qog'oz samolyot: sahifa surilganda uchadi
+const route=document.getElementById('route'),plane=document.getElementById('plane'),sky=document.querySelector('.sky'),total=route.getTotalLength();
+let want=0,at=0,flying=false;
+function place(t){const l=t*total,a=route.getPointAtLength(Math.max(0,l-2)),b=route.getPointAtLength(Math.min(total,l+2)),p=route.getPointAtLength(l);
+  plane.setAttribute('transform',`translate(${p.x} ${p.y}) rotate(${Math.atan2(b.y-a.y,b.x-a.x)*57.3})`)}
+function glide(){at+=(want-at)*.07;place(at);flying=Math.abs(want-at)>.001;if(flying)requestAnimationFrame(glide)}
+function fly(){const b=sky.getBoundingClientRect();want=Math.max(0,Math.min(1,(innerHeight-b.top-b.height*.4)/(innerHeight*.65)));
+  if(still){place(1);return}if(!flying){flying=true;requestAnimationFrame(glide)}}
+addEventListener('scroll',fly,{passive:true});addEventListener('resize',fly);place(0);fly();
+// Mahorat pufakchalari bosilganda sakraydi
+document.querySelectorAll('.bubbles li').forEach(li=>li.onclick=()=>{if(!still)li.animate([{scale:1},{scale:1.18},{scale:.92},{scale:1}],{duration:500,easing:'ease-out'})});
+// Jingalaklar
+const NS='http://www.w3.org/2000/svg',g=document.getElementById('strands'),svg=document.getElementById('curls');
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const cols=['#3f2149','#5b2f63','#7a3b66','#a4507a','#d9628f','#8d6bbf'];
+const list=[];
+function add(a,r,dx,dy,amp,turns,w){
+  const x=300+Math.cos(a)*r,y=230+Math.sin(a)*r,p=document.createElementNS(NS,'path');
+  p.setAttribute('stroke',cols[Math.floor(rnd()*cols.length)]);p.setAttribute('stroke-width',w);g.appendChild(p);
+  list.push({p,x,y,dx,dy,amp,turns,s:0,v:0,ph:rnd()*6.28});
+}
+// Tepadagi gajaklar
+for(let i=0;i<52;i++){const a=Math.PI*(1.03+.94*i/51),r=118+rnd()*30;
+  add(a,r,Math.cos(a)*(26+rnd()*30),Math.sin(a)*(22+rnd()*22)+14,9+rnd()*6,2+rnd(),3+rnd()*2.5)}
+// Tashqi momiq qatlam
+for(let i=0;i<30;i++){const a=Math.PI*(1.05+.9*i/29),r=138+rnd()*22;
+  add(a,r,Math.cos(a)*(20+rnd()*26),Math.sin(a)*(16+rnd()*20)+22,10+rnd()*7,1.6+rnd(),2.5+rnd()*2.5)}
+// Yonlarga tushgan uzun jingalaklar
+for(const side of[-1,1])for(let i=0;i<13;i++){
+  const a=side<0?Math.PI*(1.22-.34*rnd()):Math.PI*(-.22+.34*rnd()),r=116+rnd()*46;
+  add(a,r,side*(8+rnd()*46),105+rnd()*120,11+rnd()*7,3+rnd()*2,3+rnd()*2.5)}
+function draw(c){
+  const L=1+c.s,n=Math.round(c.turns*22);let d='';
+  const len=Math.hypot(c.dx,c.dy),ux=c.dx/len,uy=c.dy/len;
+  for(let i=0;i<=n;i++){const t=i/n,q=t*c.turns*6.283,A=c.amp*Math.min(1,.25+t*2)/(1+c.s*.5),
+    side=Math.sin(q)*A,along=(Math.cos(q)-1)*A*.75,sway=c.s*28*t*t*Math.sin(c.ph),
+    x=c.x+c.dx*t*L-uy*side+ux*along+sway,y=c.y+c.dy*t*L+ux*side+uy*along;
+    d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
+  c.p.setAttribute('d',d);
+}
+list.forEach(draw);
+if(still)return;
+let running=false;
+function tick(){let live=false;
+  for(const c of list){if(Math.abs(c.s)<.002&&Math.abs(c.v)<.002){if(c.s){c.s=0;draw(c)}continue}
+    c.v+=-c.s*.09;c.v*=.93;c.s+=c.v;draw(c);live=true}
+  running=live;if(live)requestAnimationFrame(tick)}
+function kick(c,f){c.v=Math.max(-.07,Math.min(.07,c.v+f));if(!running){running=true;requestAnimationFrame(tick)}}
+function touch(e){const m=svg.getScreenCTM();if(!m)return;const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());
+  for(const c of list){const d=Math.hypot(c.x+c.dx*.6-pt.x,c.y+c.dy*.6-pt.y);if(d<60&&Math.abs(c.s)<.08)kick(c,.045*(1-d/60))}}
+svg.addEventListener('pointermove',touch);svg.addEventListener('pointerdown',touch);
+// Ochilganda bir marta sakraydi
+list.forEach((c,i)=>{c.s=-.45;draw(c);setTimeout(()=>kick(c,.01),120+i*9)});
+})();
+</script>
+</body>
+</html>
