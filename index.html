@@ -1,244 +1,1378 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-mood="walk">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Go'zalxon — CV</title>
-<meta name="claude:search" content="A student CV page in soft pastels, in English and Uzbek. A crown of springy ringlets bounces when touched, a paper plane flies toward a dream as you scroll, and a button bursts into curly confetti with a kind wish.">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,100,1;1,9..144,300..700,100,1&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Go'zalxon — A Quiet Universe</title>
+<meta name="description" content="Go'zalxon — quiet mind, curly hair, bright smile, SAT dreamer heading abroad.">
+<meta name="theme-color" content="#f2f3f9" id="metaTheme">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%2324243b'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23d8daf8'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,100,1;1,9..144,300..600,100,1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--petal:#fbeef5;--milk:#fffafc;--plum:#3f2149;--rose:#d9628f;--lilac:#c9b8f2;--butter:#ffe3a1;--mint:#c4ead9;
---serif:"Fraunces",Georgia,serif}
+:root{
+  --bg:#f2f3f9;
+  --surface:rgba(255,255,255,.80);
+  --surface-solid:#ffffff;
+  --ink:#24243b;
+  --muted:#5c607d;
+  --accent:#6a62b8;
+  --accent-soft:#e1e2f7;
+  --accent-2:#8eaec8;
+  --border:rgba(36,36,59,.10);
+  --shadow:0 20px 55px rgba(45,45,85,.09);
+  --g1:#dfe2fb;--g2:#e6ebf7;--g3:#ece8f6;
+  --curl1:#2b233d;--curl2:#44345a;--curl3:#5b4b75;--curl4:#7869a6;--curl5:#9a92c9;
+  --disc1:#1e1d30;--disc2:#3b385c;--disc-ring:rgba(255,255,255,.16);
+  --confetti-1:#8e86e6;--confetti-2:#9bc2dc;--confetti-3:#c6c0f5;--confetti-4:#5e589c;--confetti-5:#ffffff;
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Figtree",system-ui,-apple-system,Segoe UI,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --radius:28px;
+}
+[data-mood="study"]{
+  --bg:#f6f3ec;
+  --surface:rgba(255,253,248,.86);
+  --surface-solid:#fffdf9;
+  --ink:#27241f;
+  --muted:#645e53;
+  --accent:#3f726b;
+  --accent-soft:#d9e7e3;
+  --accent-2:#b69c6d;
+  --border:rgba(39,36,31,.11);
+  --shadow:0 20px 55px rgba(55,48,36,.08);
+  --g1:#e9e1d2;--g2:#dce8e3;--g3:#f2e8d5;
+  --curl1:#2b241f;--curl2:#48392f;--curl3:#665041;--curl4:#4e7c75;--curl5:#9b8868;
+  --disc1:#201d19;--disc2:#414a44;--disc-ring:rgba(255,255,255,.15);
+  --confetti-1:#4b857c;--confetti-2:#c7ab78;--confetti-3:#8cb5ad;--confetti-4:#2e4f4a;--confetti-5:#f8f1e4;
+}
+[data-mood="smile"]{
+  --bg:#faf2ee;
+  --surface:rgba(255,251,248,.84);
+  --surface-solid:#fffbf8;
+  --ink:#35242c;
+  --muted:#735661;
+  --accent:#b9626a;
+  --accent-soft:#f5dce0;
+  --accent-2:#e2a878;
+  --border:rgba(53,36,44,.10);
+  --shadow:0 20px 55px rgba(120,62,74,.10);
+  --g1:#f9decb;--g2:#f5e1e4;--g3:#fbecc8;
+  --curl1:#342029;--curl2:#54303f;--curl3:#7b4658;--curl4:#b9626a;--curl5:#d89c78;
+  --disc1:#2c1d24;--disc2:#5e3945;--disc-ring:rgba(255,244,235,.18);
+  --confetti-1:#d47780;--confetti-2:#ebb382;--confetti-3:#f7d9b5;--confetti-4:#8e4959;--confetti-5:#ffffff;
+}
+[data-mood="starlit"]{
+  color-scheme:dark;
+  --bg:#0e1021;
+  --surface:rgba(22,25,48,.78);
+  --surface-solid:#181b35;
+  --ink:#eef0fc;
+  --muted:#a5aacb;
+  --accent:#c1b8ff;
+  --accent-soft:rgba(193,184,255,.16);
+  --accent-2:#8cc7e8;
+  --border:rgba(220,224,255,.12);
+  --shadow:0 24px 60px rgba(0,0,0,.42);
+  --g1:#24214d;--g2:#192848;--g3:#2c1d3e;
+  --curl1:#1f1c3a;--curl2:#37325e;--curl3:#59508c;--curl4:#9990d8;--curl5:#d6d0ff;
+  --disc1:#090b16;--disc2:#282d57;--disc-ring:rgba(214,208,255,.18);
+  --confetti-1:#c1b8ff;--confetti-2:#8cc7e8;--confetti-3:#e6e2ff;--confetti-4:#7d74c7;--confetti-5:#ffdca8;
+}
+
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--petal);color:var(--plum);font:400 17px/1.65 Figtree,system-ui,sans-serif;overflow-x:hidden}
-h1,h2,h3{font-family:var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1.05}
-h2{font-size:clamp(2.1rem,6vw,3.4rem);font-weight:500;margin-bottom:28px}
-.wrap{max-width:1040px;margin:0 auto;padding-inline:24px}
-section{padding:80px 0}
-:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
-.ph{text-decoration:underline dashed var(--rose);text-decoration-thickness:1.5px;text-underline-offset:5px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--ink);
+  font:400 16.5px/1.68 var(--sans);
+  overflow-x:hidden;
+  transition:background .55s ease,color .45s ease;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.serif{font-family:var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1.08}
+h2{font-size:clamp(2rem,5.4vw,3.15rem);font-weight:500;letter-spacing:-.015em;margin-bottom:14px}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px}
+.mono{font-family:var(--mono)}
+.muted{color:var(--muted)}
+.wrap{max-width:1060px;margin:0 auto;padding-inline:22px}
+section{padding:78px 0;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font:500 11.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:12px;
+}
+.eyebrow::before{content:"";width:22px;height:1.5px;background:var(--accent);border-radius:99px;opacity:.75}
+.lead{max-width:56ch;color:var(--muted);font-size:1.04rem;margin-bottom:32px}
+.card{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:var(--shadow);transition:background .45s,border-color .3s,transform .3s ease;
+}
+
+/* ambient sky canvas */
+#skyCanvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+
+/* floating pill nav */
+nav{
+  position:fixed;z-index:30;top:max(12px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);
+  display:flex;gap:3px;align-items:center;padding:5px;border-radius:99px;
+  background:var(--surface);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  border:1px solid var(--border);box-shadow:0 10px 34px rgba(25,25,55,.12);
+  white-space:nowrap;max-width:calc(100vw - 18px);
+  transition:background .45s,border-color .35s;
+}
+nav a{
+  color:var(--ink);text-decoration:none;padding:7px 12px;border-radius:99px;
+  font-size:.86rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav a:hover,nav a.active{background:var(--accent-soft);color:var(--accent)}
+.nav-btn{
+  border-radius:99px;padding:7px 12px;font:600 .8rem var(--mono);
+  display:inline-flex;align-items:center;gap:6px;transition:background .2s,transform .15s;
+}
+.nav-btn.primary{background:var(--ink);color:var(--surface-solid)}
+.nav-btn.music{background:var(--accent-soft);color:var(--accent);padding:7px 11px}
+.nav-btn:active{transform:scale(.95)}
+.mini-bars{display:inline-flex;align-items:flex-end;gap:2px;height:12px;width:12px;justify-content:center}
+.mini-bars i{display:block;width:2px;border-radius:2px;background:currentColor}
+.mini-bars i:nth-child(1){height:5px}
+.mini-bars i:nth-child(2){height:11px}
+.mini-bars i:nth-child(3){height:7px}
+.mini-bars.on i{animation:mbars .8s ease-in-out infinite}
+.mini-bars.on i:nth-child(2){animation-delay:-.28s}
+.mini-bars.on i:nth-child(3){animation-delay:-.55s}
+@keyframes mbars{0%,100%{height:3.5px}50%{height:12px}}
+@media(max-width:560px){
+  nav{gap:2px;padding:4px}
+  nav a{padding:7px 8px;font-size:.78rem}
+  .nav-btn{padding:7px 9px;font-size:.74rem}
+}
+@media(max-width:345px){
+  nav a[href="#desk"]{display:none}
+}
+
+/* hero */
+.hero{
+  min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:74px 18px 28px;position:relative;z-index:2;
+  background:
+    radial-gradient(62% 48% at 14% 16%,var(--g1) 0,transparent 72%),
+    radial-gradient(56% 48% at 88% 26%,var(--g2) 0,transparent 72%),
+    radial-gradient(65% 44% at 50% 102%,var(--g3) 0,transparent 72%);
+  transition:background .6s ease;
+}
+.status-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:5px 13px;border-radius:99px;background:var(--surface);
+  border:1px solid var(--border);font:500 .76rem var(--mono);color:var(--muted);
+  margin-bottom:2px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.status-pill .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 4px var(--accent-soft);animation:softPulse 2.8s ease-in-out infinite;
+}
+@keyframes softPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.88)}}
+#curls{width:min(440px,88vw);height:auto;touch-action:pan-y;display:block;cursor:grab;margin-top:-6px}
+#curls:active{cursor:grabbing}
+#curls path.strand{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.mono-circle{fill:var(--surface-solid);transition:fill .45s ease}
+.mono-ring{fill:none;stroke:var(--accent);stroke-width:1.6;stroke-dasharray:3 9;opacity:.55;transform-origin:300px 230px;animation:slowSpin 38s linear infinite}
+@keyframes slowSpin{to{transform:rotate(360deg)}}
+.mono-letter{font:italic 300 120px var(--serif);fill:var(--ink);transition:fill .45s}
+#smileArc{fill:none;stroke:var(--accent);stroke-width:3.2;stroke-linecap:round;opacity:.38;transition:opacity .45s,transform .45s;transform-origin:300px 294px}
+#curls.smiling #smileArc{opacity:1;transform:scale(1.08)}
+h1{font-size:clamp(3rem,13vw,6.2rem);font-weight:500;letter-spacing:-.025em;margin-top:-20px}
+.tag{font:italic 400 clamp(1.12rem,3.4vw,1.5rem) var(--serif);color:var(--muted);margin-top:8px;max-width:34ch}
+.hint{font-size:.8rem;color:var(--muted);opacity:.78;margin-top:6px}
+
+/* mood switcher in hero */
+.mood-strip{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:6px;
+  margin-top:16px;padding:5px;border-radius:99px;
+  background:var(--surface);border:1px solid var(--border);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+}
+.mood-pill{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:8px 14px;border-radius:99px;font-size:.84rem;font-weight:500;
+  color:var(--muted);transition:background .2s,transform .15s;
+}
+.mood-pill i{width:10px;height:10px;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.08)}
+.mood-pill:hover{color:var(--ink)}
+.mood-pill.active{background:var(--accent-soft);color:var(--ink);font-weight:600}
+@media(max-width:520px){
+  .mood-strip{border-radius:22px;padding:6px;gap:5px;width:min(360px,100%)}
+  .mood-pill{flex:1 1 calc(50% - 4px);justify-content:center;padding:9px 10px;font-size:.82rem}
+}
+
+.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
+.pill-cta{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 20px;border-radius:99px;font-size:.9rem;font-weight:600;
+  border:1px solid var(--border);background:var(--surface);color:var(--ink);
+  transition:transform .2s,background .25s,border-color .25s;text-decoration:none;
+}
+.pill-cta.solid{background:var(--ink);color:var(--surface-solid);border-color:transparent}
+.pill-cta:hover{transform:translateY(-2px);border-color:var(--accent)}
+
+/* section 01: field notes */
+.notes-layout{display:grid;grid-template-columns:1.25fr .85fr;gap:26px;align-items:start}
+.notes-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.note-card{padding:22px 22px 24px;border-radius:24px;display:grid;gap:8px;align-content:start}
+.note-card.wide{grid-column:1 / -1}
+.note-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.note-num{font:500 .75rem var(--mono);color:var(--accent);letter-spacing:.12em}
+.note-card h3{font-size:1.3rem;font-weight:500}
+.note-card p{font-size:.95rem;color:var(--muted);line-height:1.58}
+
+.dossier{padding:28px 26px;border-radius:28px;display:grid;gap:16px}
+.dossier-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px dashed var(--border)}
+.dossier-head b{font:500 1.25rem var(--serif)}
+.dossier-head span{font:500 .74rem var(--mono);color:var(--accent);padding:4px 10px;border-radius:99px;background:var(--accent-soft)}
+.dl-row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--border)}
+.dl-row:last-of-type{border-bottom:0}
+.dl-row dt{font:500 .78rem var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.dl-row dd{font:500 1rem var(--serif);text-align:right}
+.quote-chip{
+  margin-top:4px;padding:14px 16px;border-radius:18px;
+  background:var(--accent-soft);font:italic 400 .98rem/1.5 var(--serif);
+}
+@media(max-width:860px){.notes-layout{grid-template-columns:1fr}}
+@media(max-width:520px){.notes-grid{grid-template-columns:1fr}}
+
+/* section 02: music room */
+.music-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.vinyl-card{padding:26px;display:flex;flex-direction:column;gap:18px;justify-content:space-between}
+.vinyl-stage{display:flex;gap:18px;align-items:center}
+.disc{
+  width:108px;height:108px;border-radius:50%;flex-shrink:0;position:relative;
+  background:
+    radial-gradient(circle at center,var(--accent) 0 11px,var(--surface-solid) 11px 16px,var(--disc1) 16px 26px,transparent 26px),
+    repeating-radial-gradient(circle at center,var(--disc1) 0 5px,var(--disc2) 5px 6px);
+  box-shadow:0 12px 30px rgba(0,0,0,.22);border:2px solid var(--disc-ring);
+}
+.disc.spin{animation:spinVinyl 7s linear infinite}
+@keyframes spinVinyl{to{transform:rotate(360deg)}}
+.disc::after{
+  content:"";position:absolute;inset:12px;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent 0 38%,rgba(255,255,255,.11) 46%,transparent 54% 88%,rgba(255,255,255,.07) 96%,transparent);
+}
+.track-meta{min-width:0}
+.track-meta .eyebrow{margin-bottom:4px}
+.track-meta h3{font-size:1.45rem;font-weight:500;margin-bottom:4px}
+.track-meta p{font-size:.9rem;color:var(--muted)}
+#wave{width:100%;height:54px;border-radius:14px;background:var(--accent-soft);display:block}
+.m-controls{display:flex;align-items:center;justify-content:center;gap:12px}
+.m-btn{
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--border);
+  background:var(--surface-solid);color:var(--ink);display:grid;place-items:center;
+  font-size:1rem;transition:transform .16s,border-color .2s;
+}
+.m-btn:hover{border-color:var(--accent);transform:scale(1.06)}
+.m-play{
+  width:54px;height:54px;border-radius:50%;background:var(--ink);color:var(--surface-solid);
+  display:grid;place-items:center;font-size:1.1rem;box-shadow:0 10px 24px rgba(0,0,0,.18);
+  transition:transform .16s;
+}
+.m-play:hover{transform:scale(1.06)}
+.m-vol{display:flex;align-items:center;gap:10px;font:500 .78rem var(--mono);color:var(--muted)}
+.m-vol input{flex:1;accent-color:var(--accent);cursor:pointer;height:20px}
+.track-list{display:grid;gap:10px}
+.t-item{
+  width:100%;text-align:left;padding:15px 18px;border-radius:20px;
+  display:flex;align-items:center;gap:14px;
+  background:var(--surface);border:1px solid var(--border);
+  transition:border-color .25s,background .25s,transform .18s;
+}
+.t-item:hover{border-color:var(--accent);transform:translateX(3px)}
+.t-item.active{background:var(--accent-soft);border-color:var(--accent)}
+.t-idx{font:600 .78rem var(--mono);color:var(--accent);width:26px;flex-shrink:0}
+.t-info{flex:1;min-width:0}
+.t-info b{display:block;font:500 1.05rem var(--serif);color:var(--ink)}
+.t-info small{display:block;font-size:.82rem;color:var(--muted)}
+.t-mood{font:500 .7rem var(--mono);padding:4px 9px;border-radius:99px;border:1px solid var(--border);color:var(--muted);flex-shrink:0}
+@media(max-width:820px){.music-grid{grid-template-columns:1fr}}
+@media(max-width:440px){.vinyl-stage{flex-direction:column;text-align:center}.disc{width:96px;height:96px}}
+
+/* section 03: boarding pass + sky flight */
+.journey-wrap{display:grid;gap:22px}
+.pass{
+  display:grid;grid-template-columns:1fr auto 260px;overflow:hidden;border-radius:28px;
+}
+.pass-main{padding:28px 30px;display:grid;gap:18px}
+.route-codes{display:flex;align-items:center;gap:16px}
+.code-box strong{display:block;font:600 clamp(2rem,6vw,3rem)/1 var(--serif);letter-spacing:-.02em}
+.code-box span{font:500 .78rem var(--mono);color:var(--muted)}
+.flight-line{
+  flex:1;height:2px;position:relative;
+  background:repeating-linear-gradient(90deg,var(--accent) 0 6px,transparent 6px 12px);
+}
+.flight-line::after{
+  content:"✈";position:absolute;top:50%;left:50%;transform:translate(-50%,-52%);
+  background:var(--surface-solid);padding:2px 8px;border-radius:99px;
+  color:var(--accent);font-size:1rem;border:1px solid var(--border);
+}
+.pass-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pass-field small{display:block;font:500 .7rem var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.pass-field b{display:block;font:500 1rem var(--serif);margin-top:2px}
+.pass-tear{width:1px;border-left:2px dashed var(--border);position:relative;margin:18px 0}
+.pass-stub{padding:28px 24px;display:grid;gap:14px;align-content:center;background:var(--accent-soft);text-align:center}
+.pass-stub .gate{font:600 2rem/1 var(--mono);color:var(--ink)}
+.barcode{
+  height:44px;width:100%;max-width:190px;margin:4px auto 0;border-radius:4px;opacity:.7;
+  background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 6px,transparent 6px 9px,var(--ink) 9px 12px,transparent 12px 15px);
+}
+@media(max-width:780px){
+  .pass{grid-template-columns:1fr}
+  .pass-tear{width:auto;height:1px;border-left:0;border-top:2px dashed var(--border);margin:0 22px}
+  .pass-stub{padding:22px}
+}
+.sky{
+  position:relative;border-radius:30px;padding:18px 10px;
+  background:linear-gradient(155deg,var(--g1),var(--g2) 55%,var(--g3));
+  border:1px solid var(--border);box-shadow:var(--shadow);overflow:hidden;
+  transition:background .55s ease;
+}
+.sky svg{display:block;width:100%;height:auto;overflow:visible}
+.sky text{font:600 32px var(--serif);fill:var(--ink)}
+@media(max-width:600px){.sky text{font-size:48px}}
+
+/* section 04: skills constellation */
+.bubbles{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;list-style:none}
+.bubbles button{
+  font:500 clamp(1.02rem,2.6vw,1.32rem) var(--serif);
+  padding:14px 24px;border-radius:99px;
+  background:var(--surface);border:1px solid var(--border);color:var(--ink);
+  box-shadow:0 10px 28px rgba(35,35,65,.07);
+  transition:transform .25s ease,background .25s,border-color .25s,color .25s;
+}
+.bubbles button:hover,.bubbles button.active{
+  background:var(--accent-soft);border-color:var(--accent);color:var(--ink);transform:translateY(-4px);
+}
+.skill-whisper{
+  margin:22px auto 0;max-width:52ch;text-align:center;min-height:3.2em;
+  padding:14px 22px;border-radius:20px;background:var(--surface);border:1px dashed var(--border);
+  font:italic 400 1.08rem/1.5 var(--serif);color:var(--muted);
+}
+
+/* section 05: quiet desk (SAT + silent timer) */
+.desk-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:start}
+.sat-card,.timer-card{padding:26px}
+.sat-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap}
+.sat-badge{font:600 .76rem var(--mono);padding:5px 11px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+.sat-q{font:500 1.2rem/1.45 var(--serif);margin-bottom:16px}
+.sat-opts{display:grid;gap:9px}
+.sat-opt{
+  text-align:left;padding:12px 16px;border-radius:15px;
+  border:1px solid var(--border);background:var(--surface-solid);color:var(--ink);
+  font-size:.95rem;transition:border-color .2s,background .2s,transform .12s;
+}
+.sat-opt:hover:not(:disabled){border-color:var(--accent);transform:translateX(3px)}
+.sat-opt.correct{border-color:#2c9e78;background:rgba(44,158,120,.14);color:var(--ink)}
+.sat-opt.wrong{border-color:#c95e6a;background:rgba(201,94,106,.12)}
+.sat-fb{margin-top:14px;font-size:.92rem;color:var(--muted);min-height:2.6em;line-height:1.5}
+.sat-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px;flex-wrap:wrap}
+.sat-dots{display:flex;gap:6px}
+.sat-dots i{width:9px;height:9px;border-radius:50%;background:var(--border);display:block}
+.sat-dots i.done{background:var(--accent)}
+
+.timer-card{display:grid;justify-items:center;text-align:center;gap:16px}
+.ring-wrap{position:relative;width:168px;height:168px;display:grid;place-items:center}
+.ring-wrap svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring-bg{fill:none;stroke:var(--border);stroke-width:7}
+.ring-fg{fill:none;stroke:var(--accent);stroke-width:7;stroke-linecap:round;transition:stroke-dashoffset .5s linear}
+.timer-readout{position:absolute;display:grid;gap:2px}
+.timer-readout b{font:600 1.9rem/1 var(--mono);letter-spacing:-.02em}
+.timer-readout span{font:500 .7rem var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.timer-presets{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.tp{padding:6px 12px;border-radius:99px;border:1px solid var(--border);font:500 .78rem var(--mono);color:var(--muted)}
+.tp.active{background:var(--accent-soft);border-color:var(--accent);color:var(--ink)}
+.timer-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+@media(max-width:860px){.desk-grid{grid-template-columns:1fr}}
+
+/* closing / surprise drawer */
+.closing{
+  margin-top:34px;background:var(--ink);color:var(--surface-solid);
+  border-radius:48% 48% 0 0 / 56px 56px 0 0;
+  text-align:center;padding:88px 22px calc(92px + env(safe-area-inset-bottom));
+  position:relative;z-index:2;
+}
+[data-mood="starlit"] .closing{background:#181b38;color:#eef0fc;border-top:1px solid var(--border)}
+.closing h2{color:inherit}
+.closing .sub{opacity:.78;max-width:42ch;margin:0 auto 24px;font-size:.98rem}
+#gift{
+  background:var(--accent);color:#fff;font:600 1.02rem var(--sans);
+  padding:16px 32px;border-radius:99px;
+  box-shadow:0 14px 34px rgba(0,0,0,.22);
+  transition:transform .25s cubic-bezier(.3,1.8,.5,1);
+}
+[data-mood="starlit"] #gift{color:#121329}
+#gift:hover{transform:scale(1.06)}
+#wish{
+  font:italic 400 clamp(1.25rem,3.6vw,1.65rem)/1.45 var(--serif);
+  max-width:34ch;margin:26px auto 10px;min-height:3.8em;
+}
+#wishMeta{font:500 .76rem var(--mono);opacity:.62;margin-bottom:28px;min-height:1.4em}
+.links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.links a{
+  text-decoration:none;font:600 .9rem var(--sans);
+  padding:12px 22px;border-radius:99px;
+  border:1px solid rgba(255,255,255,.22);color:inherit;
+  background:rgba(255,255,255,.08);transition:transform .2s,background .2s;
+}
+.links a:hover{transform:translateY(-2px);background:rgba(255,255,255,.16)}
+footer{margin-top:44px;font:500 .8rem var(--mono);opacity:.6}
+
+/* floating mini player */
+#miniPlayer{
+  position:fixed;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
+  z-index:28;display:flex;align-items:center;gap:10px;padding:7px 10px 7px 14px;
+  border-radius:99px;background:var(--surface);border:1px solid var(--border);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:0 12px 34px rgba(15,15,40,.18);
+  max-width:calc(100vw - 24px);transition:opacity .25s,transform .25s;
+}
+#miniPlayer.hide{opacity:0;pointer-events:none;transform:translate(-50%,16px)}
+#miniPlayer .mt{font:500 .8rem var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
+#miniPlayer button{width:32px;height:32px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:.82rem;flex-shrink:0}
+#party{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+@media(max-width:560px){
+  section{padding:56px 0}
+  .wrap{padding-inline:16px}
+  .note-card,.dossier,.vinyl-card,.sat-card,.timer-card,.pass-main{padding:20px}
+}
 </style>
 </head>
 <body>
+<canvas id="skyCanvas" aria-hidden="true"></canvas>
 
-<style>
-nav{position:fixed;z-index:9;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:4px;align-items:center;padding:6px;border-radius:99px;background:rgba(255,250,252,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #fff;box-shadow:0 8px 30px rgba(120,60,130,.14);white-space:nowrap}
-nav a{color:var(--plum);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:.92rem;font-weight:500}
-nav a:hover{background:var(--lilac)}
-nav button{border:0;background:var(--plum);color:#fff;border-radius:99px;padding:7px 14px;font:600 .85rem Figtree,sans-serif;cursor:pointer}
-@media(max-width:560px){nav a{padding:6px 7px;font-size:.8rem}nav button{padding:6px 10px}}
-</style>
-<nav>
-  <a href="#about" data-uz="Men haqimda">About</a>
-  <a href="#path" data-uz="Ta'lim">Studies</a>
-  <a href="#skills" data-uz="Mahorat">Skills</a>
-  <a href="#contact" data-uz="Aloqa">Contact</a>
-  <button id="lang" type="button" aria-label="O'zbek tiliga o'tish">UZ</button>
+<nav aria-label="Primary">
+  <a href="#notes" data-i="navNotes">Notes</a>
+  <a href="#music" data-i="navMusic">Music</a>
+  <a href="#journey" data-i="navJourney">Journey</a>
+  <a href="#desk" data-i="navDesk">Desk</a>
+  <button class="nav-btn music" id="navMusicBtn" type="button" aria-label="Toggle ambient music">
+    <span class="mini-bars" id="navBars"><i></i><i></i><i></i></span>
+  </button>
+  <button class="nav-btn primary" id="langBtn" type="button" aria-label="Switch to Uzbek">UZ</button>
 </nav>
 
-<style>
-.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 16px 40px;position:relative;
-background:radial-gradient(60% 45% at 15% 20%,#e3d8ff 0,transparent 70%),radial-gradient(55% 45% at 88% 30%,#ffd9e6 0,transparent 70%),radial-gradient(60% 40% at 50% 100%,#fff0c9 0,transparent 70%)}
-#curls{width:min(560px,96vw);height:auto;touch-action:pan-y;display:block}
-#curls path{fill:none;stroke-linecap:round;stroke-linejoin:round}
-.mono{font:italic 300 120px var(--serif);fill:var(--plum)}
-h1{font-size:clamp(3.6rem,15vw,9rem);font-weight:600;letter-spacing:-.02em;margin-top:-12px}
-.tag{font:italic 400 clamp(1.35rem,4vw,1.9rem) var(--serif);margin-top:14px}
-.hint{font-size:.85rem;opacity:.65;margin-top:18px}
-</style>
-<header class="hero">
-  <svg id="curls" viewBox="0 0 600 500" role="img" aria-label="A crown of curls">
-    <circle cx="300" cy="230" r="112" fill="#fffafc"/>
-    <text class="mono" x="300" y="268" text-anchor="middle">G</text>
+<header class="hero" id="top">
+  <div class="status-pill"><span class="dot"></span><span id="statusText"></span></div>
+  <svg id="curls" viewBox="0 0 600 470" role="img" aria-label="An interactive crown of springy curls">
+    <circle class="mono-ring" cx="300" cy="224" r="168"/>
+    <circle class="mono-circle" cx="300" cy="224" r="110"/>
+    <text class="mono-letter" x="300" y="262" text-anchor="middle">G</text>
+    <path id="smileArc" d="M276 286 Q300 305 324 286"/>
     <g id="strands"></g>
   </svg>
   <h1>Go'zalxon</h1>
-  <p class="tag" data-uz="Shunchaki yaxshi inson">Simply a good person</p>
-  <p class="hint" data-uz="Jingalaklarga tegib ko'ring">Touch the curls</p>
+  <p class="tag" id="heroTag"></p>
+  <p class="hint" data-i="curlHint"></p>
+
+  <div class="mood-strip" role="group" aria-label="Mood selector" id="moodStrip">
+    <button type="button" class="mood-pill active" data-mood="walk"><i style="background:#8a82dc"></i><span data-i="mWalk"></span></button>
+    <button type="button" class="mood-pill" data-mood="study"><i style="background:#4b857c"></i><span data-i="mStudy"></span></button>
+    <button type="button" class="mood-pill" data-mood="smile"><i style="background:#d47780"></i><span data-i="mSmile"></span></button>
+    <button type="button" class="mood-pill" data-mood="starlit"><i style="background:linear-gradient(135deg,#c9c2ff,#38346e);border-color:rgba(255,255,255,.35)"></i><span data-i="mStar"></span></button>
+  </div>
+
+  <div class="hero-actions">
+    <button type="button" class="pill-cta solid" id="heroListenBtn"></button>
+    <a class="pill-cta" href="#journey" data-i="heroCta2"></a>
+  </div>
 </header>
 
-<style>
-.about{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
-.about p{font-size:1.2rem;max-width:52ch}
-.facts{background:var(--milk);border-radius:48% 52% 45% 55%/55% 48% 52% 45%;padding:64px 40px;text-align:center;box-shadow:0 24px 60px rgba(120,60,130,.13)}
-.facts dt{font-size:.9rem;opacity:.65}
-.facts dd{font:500 1.35rem var(--serif);margin-bottom:14px}
-@media(max-width:760px){.about{grid-template-columns:1fr;gap:32px}}
-</style>
-<section id="about" class="wrap">
-  <h2 data-uz="Men haqimda">About me</h2>
-  <div class="about">
-    <p data-uz="Salom! Men Go'zalxonman. Shunchaki jim yashashni hohlaydigan inson va eng yaxshi dugona. Ismimga yarasha go'zal qiz.">Hi! I'm Go'zalxon. Someone who simply wants to live quietly, and the best of friends. A beautiful girl, just like my name says.</p>
-    <dl class="facts">
-      <dt data-uz="Shahar">City</dt><dd data-uz="Urganch">Urgench</dd>
-      <dt data-uz="Tillar">Languages</dt><dd data-uz="O'zbek, ingliz">Uzbek, English</dd>
-      <dt data-uz="Orzu">Dream</dt><dd>Abroad</dd>
-    </dl>
+<section id="notes" class="wrap reveal">
+  <span class="eyebrow" data-i="s1Eye"></span>
+  <h2 data-i="s1Title"></h2>
+  <p class="lead" data-i="s1Lead"></p>
+  <div class="notes-layout">
+    <div class="notes-grid" id="notesGrid"></div>
+    <aside class="card dossier">
+      <div class="dossier-head"><b data-i="dosTitle"></b><span>v.2026</span></div>
+      <dl>
+        <div class="dl-row"><dt data-i="fCity"></dt><dd data-i="vCity"></dd></div>
+        <div class="dl-row"><dt data-i="fLang"></dt><dd data-i="vLang"></dd></div>
+        <div class="dl-row"><dt data-i="fPrep"></dt><dd>SAT</dd></div>
+        <div class="dl-row"><dt data-i="fDream"></dt><dd data-i="vDream"></dd></div>
+        <div class="dl-row"><dt data-i="fRule"></dt><dd data-i="vRule"></dd></div>
+      </dl>
+      <div class="quote-chip" id="moodQuote"></div>
+    </aside>
   </div>
 </section>
 
-<style>
-.path{list-style:none;position:relative;padding-left:64px}
-.path::before{content:"";position:absolute;left:4px;top:0;bottom:0;width:32px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='44'%3E%3Cpath d='M16 0C36 10 30 34 16 32S6 14 16 22s6 18 0 22' fill='none' stroke='%23d9628f' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") repeat-y}
-.path li{background:var(--milk);border-radius:28px;padding:24px 28px;margin-bottom:22px;max-width:640px}
-.path time{color:#a83565;font-weight:600}
-.path h3{font-size:1.6rem;font-weight:500;margin:4px 0 6px}
-</style>
-<section id="path" class="wrap">
-  <h2 data-uz="Ta'lim yo'lim">Where I study</h2>
-  <ol class="path">
-    <li><time datetime="2026">2026 – 2027</time><h3 data-uz="UrDU akademik litseyi">Academic Lyceum of Urgench State University</h3><p data-uz="Xorijiy til (ingliz) yo'nalishi">Foreign languages: English</p></li>
-  </ol>
-</section>
-
-<style>
-.bubbles{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;list-style:none}
-.bubbles li{font:500 clamp(1.15rem,3vw,1.7rem) var(--serif);padding:18px 32px;border-radius:99px;background:var(--lilac);animation:bob 6s ease-in-out infinite}
-.bubbles li:nth-child(3n+2){background:var(--butter);animation-delay:-2s}
-.bubbles li:nth-child(3n){background:var(--mint);animation-delay:-4s}
-.bubbles li:nth-child(4){background:#ffc9da}
-@keyframes bob{50%{transform:translateY(-9px) rotate(1.5deg)}}
-.note{text-align:center;margin-top:28px;font-size:.95rem}
-</style>
-<section id="skills" class="wrap">
-  <h2 style="text-align:center" data-uz="Mahoratlarim">My skills</h2>
-  <ul class="bubbles">
-    <li data-uz="Tez o'rganish">Fast learning</li>
-    <li data-uz="Ijodkorlik">Creativity</li>
-    <li data-uz="Kompyuter savodxonligi">Computer literacy</li>
-    <li data-uz="Ingliz tili">English</li>
-    <li data-uz="Matematika">Maths</li>
-  </ul>
-</section>
-
-<style>
-.dream{text-align:center}
-.sky{position:relative;background:linear-gradient(160deg,#e9e0ff,#ffe3ee 55%,#fff0cc);border-radius:44px;padding:20px 8px;box-shadow:0 24px 60px rgba(120,60,130,.13)}
-.sky svg{display:block;width:100%;height:auto;overflow:visible}
-.sky text{font:600 34px var(--serif);fill:var(--plum)}
-@media(max-width:600px){.sky text{font-size:52px}}
-</style>
-<section class="wrap dream">
-  <h2 data-uz="Orzum sari">On the way to my dream</h2>
-  <div class="sky">
-    <svg viewBox="0 0 900 340" role="img" aria-label="A paper plane flying from Urgench to Abroad">
-      <path id="route" d="M80 260C190 270 250 150 320 150S390 250 330 250 300 120 450 100 620 210 570 225 520 110 660 80 780 100 815 75" fill="none" stroke="#d9628f" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14"/>
-      <circle cx="80" cy="260" r="11" fill="#3f2149"/><circle cx="815" cy="75" r="11" fill="#d9628f"/>
-      <text x="40" y="320" data-uz="Urganch">Urgench</text><text x="860" y="44" text-anchor="end">Abroad</text>
-      <g id="plane" transform="translate(80 260)"><path d="M34 0L-24-22L-12 0L-24 22Z" fill="#fff" stroke="#3f2149" stroke-width="3" stroke-linejoin="round"/><path d="M-12 0H34" stroke="#3f2149" stroke-width="2.5"/></g>
-    </svg>
+<section id="music" class="wrap reveal">
+  <span class="eyebrow" data-i="s2Eye"></span>
+  <h2 data-i="s2Title"></h2>
+  <p class="lead" data-i="s2Lead"></p>
+  <div class="music-grid">
+    <div class="card vinyl-card">
+      <div class="vinyl-stage">
+        <div class="disc" id="disc" aria-hidden="true"></div>
+        <div class="track-meta">
+          <span class="eyebrow" id="playState"></span>
+          <h3 id="trackTitle"></h3>
+          <p id="trackDesc"></p>
+        </div>
+      </div>
+      <canvas id="wave" aria-label="Ambient sound wave"></canvas>
+      <div class="m-controls">
+        <button class="m-btn" id="prevTrack" type="button" aria-label="Previous track">⏮</button>
+        <button class="m-play" id="playToggle" type="button" aria-label="Play or pause">▶</button>
+        <button class="m-btn" id="nextTrack" type="button" aria-label="Next track">⏭</button>
+      </div>
+      <div class="m-vol">
+        <span data-i="volLbl"></span>
+        <input type="range" id="volRange" min="0" max="100" value="58" aria-label="Volume">
+        <span id="volNum" style="width:36px;text-align:right">58%</span>
+      </div>
+    </div>
+    <div class="track-list" id="trackList"></div>
   </div>
 </section>
 
-<style>
-.contact{background:var(--plum);color:#fff;border-radius:50% 50% 0 0/90px 90px 0 0;text-align:center;padding:110px 24px 50px}
-.contact p{max-width:40ch;margin:0 auto 28px}
-.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.links a,#gift{border:0;cursor:pointer;text-decoration:none;font:600 1rem Figtree,sans-serif;color:var(--plum);background:var(--butter);padding:14px 26px;border-radius:99px;transition:transform .3s cubic-bezier(.3,2,.5,1)}
-.links a{background:var(--lilac)}
-.links .by{background:var(--butter)}
-.links a:hover,#gift:hover{transform:scale(1.07)}
-#gift{background:#ffc9da;font-size:1.15rem;padding:18px 36px}
-#wish{font:italic 400 1.6rem/1.4 var(--serif);max-width:28ch;margin:26px auto;min-height:4.4em}
-#party{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
-footer{margin-top:60px;font-size:.85rem;opacity:.7}
-</style>
-<section id="contact" class="contact">
-  <h2 data-uz="Sizga kichik syurpriz bor">There's a little surprise for you</h2>
-  <button type="button" id="gift" data-uz="Syurprizni ochish">Open the surprise</button>
-  <p id="wish" role="status" aria-live="polite"></p>
-  <div class="links">
-    <a href="https://t.me/ShoxaCoder" target="_blank" rel="noopener">Telegram</a>
-    <a class="by" href="https://shohjahon.cv" target="_blank" rel="noopener" data-uz="Sayt muallifi">Site creator</a>
+<section id="journey" class="wrap reveal">
+  <span class="eyebrow" data-i="s3Eye"></span>
+  <h2 data-i="s3Title"></h2>
+  <p class="lead" data-i="s3Lead"></p>
+  <div class="journey-wrap">
+    <div class="card pass">
+      <div class="pass-main">
+        <div class="route-codes">
+          <div class="code-box"><strong>UGC</strong><span data-i="vCity"></span></div>
+          <div class="flight-line" aria-hidden="true"></div>
+          <div class="code-box" style="text-align:right"><strong>INTL</strong><span data-i="vDream"></span></div>
+        </div>
+        <div class="pass-grid">
+          <div class="pass-field"><small data-i="pPass"></small><b>Go'zalxon</b></div>
+          <div class="pass-field"><small data-i="pSchool"></small><b data-i="vSchool"></b></div>
+          <div class="pass-field"><small data-i="pMajor"></small><b data-i="vMajor"></b></div>
+          <div class="pass-field"><small data-i="pSeat"></small><b data-i="vSeat"></b></div>
+        </div>
+      </div>
+      <div class="pass-tear" aria-hidden="true"></div>
+      <div class="pass-stub">
+        <span class="mono muted" style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase" data-i="pGate"></span>
+        <div class="gate">SAT</div>
+        <span class="mono" style="font-size:.82rem;color:var(--accent)" data-i="pDate"></span>
+        <div class="barcode" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="sky">
+      <svg viewBox="0 0 900 320" role="img" aria-label="A paper plane gliding from Urgench toward Abroad">
+        <circle cx="150" cy="64" r="2.6" fill="var(--accent)" opacity=".45"/>
+        <circle cx="420" cy="48" r="2" fill="var(--accent)" opacity=".35"/>
+        <circle cx="690" cy="148" r="2.8" fill="var(--accent)" opacity=".4"/>
+        <circle cx="240" cy="240" r="2" fill="var(--accent)" opacity=".32"/>
+        <path id="route" d="M76 248 C186 258 248 138 320 138 S392 238 332 238 302 108 456 92 624 198 574 214 522 100 666 74 780 96 818 68" fill="none" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 14"/>
+        <circle cx="76" cy="248" r="10" fill="var(--ink)"/>
+        <circle cx="818" cy="68" r="10" fill="var(--accent)"/>
+        <text x="42" y="302" data-i="vCity"></text>
+        <text x="860" y="40" text-anchor="end" data-i="vDream"></text>
+        <g id="plane" transform="translate(76 248)">
+          <path d="M32 0 L-22 -20 L-10 0 L-22 20 Z" fill="var(--surface-solid)" stroke="var(--ink)" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M-10 0 H32" stroke="var(--ink)" stroke-width="2.2"/>
+        </g>
+      </svg>
+    </div>
   </div>
-  <footer>gozalxon.cv</footer>
 </section>
+
+<section id="skills" class="wrap reveal" style="text-align:center">
+  <span class="eyebrow" data-i="s4Eye"></span>
+  <h2 data-i="s4Title"></h2>
+  <p class="lead" style="margin-inline:auto" data-i="s4Lead"></p>
+  <ul class="bubbles" id="skillList"></ul>
+  <p class="skill-whisper" id="skillWhisper" aria-live="polite"></p>
+</section>
+
+<section id="desk" class="wrap reveal">
+  <span class="eyebrow" data-i="s5Eye"></span>
+  <h2 data-i="s5Title"></h2>
+  <p class="lead" data-i="s5Lead"></p>
+  <div class="desk-grid">
+    <div class="card sat-card">
+      <div class="sat-head">
+        <span class="sat-badge" id="satTag"></span>
+        <div class="sat-dots" id="satDots"></div>
+      </div>
+      <div class="sat-q" id="satQ"></div>
+      <div class="sat-opts" id="satOpts"></div>
+      <div class="sat-fb" id="satFb" aria-live="polite"></div>
+      <div class="sat-foot">
+        <span class="mono muted" style="font-size:.82rem" id="satScore"></span>
+        <div style="display:flex;gap:8px">
+          <button type="button" class="pill-cta" id="satReset" style="padding:8px 16px;font-size:.82rem"></button>
+          <button type="button" class="pill-cta solid" id="satNext" style="padding:8px 16px;font-size:.82rem"></button>
+        </div>
+      </div>
+    </div>
+    <div class="card timer-card">
+      <span class="eyebrow" style="margin:0" data-i="timerEye"></span>
+      <div class="ring-wrap">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="ring-bg" cx="60" cy="60" r="52"/>
+          <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52" stroke-dasharray="326.73" stroke-dashoffset="0"/>
+        </svg>
+        <div class="timer-readout">
+          <b id="timerText">25:00</b>
+          <span id="timerState"></span>
+        </div>
+      </div>
+      <div class="timer-presets" id="timerPresets">
+        <button type="button" class="tp active" data-min="25">25m</button>
+        <button type="button" class="tp" data-min="10">10m</button>
+        <button type="button" class="tp" data-min="5">5m</button>
+      </div>
+      <div class="timer-actions">
+        <button type="button" class="pill-cta solid" id="timerToggle" style="padding:10px 22px;font-size:.86rem"></button>
+        <button type="button" class="pill-cta" id="timerResetBtn" style="padding:10px 18px;font-size:.86rem"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing" id="contact">
+  <div class="wrap">
+    <h2 data-i="cTitle"></h2>
+    <p class="sub" data-i="cSub"></p>
+    <button type="button" id="gift"></button>
+    <p id="wish" role="status" aria-live="polite"></p>
+    <p id="wishMeta"></p>
+    <div class="links">
+      <a href="https://t.me/ShoxaCoder" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://shohjahon.cv" target="_blank" rel="noopener" data-i="creator"></a>
+    </div>
+    <footer>gozalxon.cv · quiet skies &amp; good music</footer>
+  </div>
+</section>
+
+<div id="miniPlayer" class="hide" role="region" aria-label="Mini music player">
+  <span class="mini-bars on"><i></i><i></i><i></i></span>
+  <span class="mt" id="miniTrackName"></span>
+  <button type="button" id="miniToggle" aria-label="Pause music">❚❚</button>
+</div>
 <canvas id="party" aria-hidden="true"></canvas>
 
 <script>
 (()=>{
-const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// Til almashtirish
-const items=[...document.querySelectorAll('[data-uz]')].map(el=>({el,en:el.textContent,uz:el.dataset.uz}));
-let lang='en';const btn=document.getElementById('lang');
-function setLang(l){lang=l;items.forEach(i=>i.el.textContent=i[l]);document.documentElement.lang=l;
-btn.textContent=l==='uz'?'EN':'UZ';btn.setAttribute('aria-label',l==='uz'?'Switch to English':"O'zbek tiliga o'tish");
-try{localStorage.setItem('gz-lang2',l)}catch(e){}}
-btn.onclick=()=>setLang(lang==='uz'?'en':'uz');
-try{if(localStorage.getItem('gz-lang2')==='uz')setLang('uz')}catch(e){}
-// Syurpriz
-const wishes={en:["Go'zalxon, may your road abroad be bright and easy.","The world is lucky to have a friend like you.","Stay as lovely as your name, and keep smiling."],
-uz:["Go'zalxon, xorijga boradigan yo'ling ochiq va oson bo'lsin.","Senday dugonasi borlar juda omadli.","Ismingdek go'zal bo'lib qol, doim kulib yur."]};
-const wish=document.getElementById('wish'),gift=document.getElementById('gift'),cv=document.getElementById('party'),cx=cv.getContext('2d');
-let shown=-1,bits=[],partying=false;
-const tell=()=>{wish.textContent=shown<0?'':wishes[lang][shown]};
-btn.addEventListener('click',()=>{tell();fly()});
-gift.onclick=()=>{shown=(shown+1)%3;tell();if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  const d=devicePixelRatio||1,b=gift.getBoundingClientRect();cv.width=innerWidth*d;cv.height=innerHeight*d;cx.setTransform(d,0,0,d,0,0);
-  for(let i=0;i<110;i++){const a=Math.random()*6.283,v=3+Math.random()*9;bits.push({x:b.left+b.width/2,y:b.top+b.height/2,vx:Math.cos(a)*v,vy:Math.sin(a)*v-6,r:5+Math.random()*7,q:Math.random()*6,w:(Math.random()-.5)*.3,c:['#ff8fb4','#c9b8f2','#ffe3a1','#c4ead9','#fff'][i%5],life:130})}
-  if(!partying){partying=true;requestAnimationFrame(rain)}};
-function rain(){cx.clearRect(0,0,innerWidth,innerHeight);
-  bits=bits.filter(p=>--p.life>0);
-  for(const p of bits){p.vy+=.2;p.vx*=.98;p.vy*=.98;p.x+=p.vx;p.y+=p.vy;p.q+=p.w;
-    cx.save();cx.translate(p.x,p.y);cx.rotate(p.q);cx.globalAlpha=Math.min(1,p.life/30);cx.strokeStyle=p.c;cx.lineWidth=3;cx.lineCap='round';cx.beginPath();
-    for(let t=0;t<=30;t++){const u=t/30*12.566,X=t/30*p.r*3+Math.cos(u)*p.r*.5,Y=Math.sin(u)*p.r*.6;t?cx.lineTo(X,Y):cx.moveTo(X,Y)}
-    cx.stroke();cx.restore()}
-  partying=bits.length>0;if(partying)requestAnimationFrame(rain);else cx.clearRect(0,0,innerWidth,innerHeight)}
-// Qog'oz samolyot: sahifa surilganda uchadi
-const route=document.getElementById('route'),plane=document.getElementById('plane'),sky=document.querySelector('.sky'),total=route.getTotalLength();
-let want=0,at=0,flying=false;
-function place(t){const l=t*total,a=route.getPointAtLength(Math.max(0,l-2)),b=route.getPointAtLength(Math.min(total,l+2)),p=route.getPointAtLength(l);
-  plane.setAttribute('transform',`translate(${p.x} ${p.y}) rotate(${Math.atan2(b.y-a.y,b.x-a.x)*57.3})`)}
-function glide(){at+=(want-at)*.07;place(at);flying=Math.abs(want-at)>.001;if(flying)requestAnimationFrame(glide)}
-function fly(){const b=sky.getBoundingClientRect();want=Math.max(0,Math.min(1,(innerHeight-b.top-b.height*.4)/(innerHeight*.65)));
-  if(still){place(1);return}if(!flying){flying=true;requestAnimationFrame(glide)}}
-addEventListener('scroll',fly,{passive:true});addEventListener('resize',fly);place(0);fly();
-// Mahorat pufakchalari bosilganda sakraydi
-document.querySelectorAll('.bubbles li').forEach(li=>li.onclick=()=>{if(!still)li.animate([{scale:1},{scale:1.18},{scale:.92},{scale:1}],{duration:500,easing:'ease-out'})});
-// Jingalaklar
-const NS='http://www.w3.org/2000/svg',g=document.getElementById('strands'),svg=document.getElementById('curls');
-let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
-const cols=['#3f2149','#5b2f63','#7a3b66','#a4507a','#d9628f','#8d6bbf'];
-const list=[];
-function add(a,r,dx,dy,amp,turns,w){
-  const x=300+Math.cos(a)*r,y=230+Math.sin(a)*r,p=document.createElementNS(NS,'path');
-  p.setAttribute('stroke',cols[Math.floor(rnd()*cols.length)]);p.setAttribute('stroke-width',w);g.appendChild(p);
-  list.push({p,x,y,dx,dy,amp,turns,s:0,v:0,ph:rnd()*6.28});
+'use strict';
+const reduced = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+/* ---------- Copy & Data (EN default, UZ second) ---------- */
+const MOODS = {
+  walk: {
+    theme: '#f2f3f9',
+    tag: { en: 'Quietly brilliant. Walking at her own pace.', uz: 'Sokin, aqlli va o‘z maromida yashaydigan qiz.' },
+    status: { en: 'walking alone · good company', uz: 'yolg‘iz sayr · o‘z olamida' },
+    quote: { en: '“Solitude isn’t emptiness when you actually enjoy your own mind.”', uz: '“O‘z fikrlaringiz bilan tinch bo‘lsangiz, yolg‘izlik bo‘shliq emas.”' },
+    track: 0,
+    sky: 'mist'
+  },
+  study: {
+    theme: '#f6f3ec',
+    tag: { en: 'Sharp mind, steady pencil, quiet ambition.', uz: 'O‘tkir aql, sokin diqqat va katta maqsad.' },
+    status: { en: 'SAT prep · focus mode', uz: 'SAT tayyorgarlik · diqqat rejimi' },
+    quote: { en: '“Small quiet hours of practice build the loudest futures.”', uz: '“Sokin o‘qilgan soatlar eng katta natijalarni yaratadi.”' },
+    track: 1,
+    sky: 'desk'
+  },
+  smile: {
+    theme: '#faf2ee',
+    tag: { en: 'A rare, calm smile that stays with you.', uz: 'Unutib bo‘lmaydigan, sokin va go‘zal tabassum.' },
+    status: { en: 'warm hour · soft smile', uz: 'iliq lahza · mayin tabassum' },
+    quote: { en: '“Some smiles don’t try to be noticed — they just stay in memory.”', uz: '“Ba’zi tabassumlar e’tibor so‘ramaydi — shunchaki xotirada qoladi.”' },
+    track: 2,
+    sky: 'warm'
+  },
+  starlit: {
+    theme: '#0e1021',
+    tag: { en: 'Curls, moonlight, headphones, and far horizons.', uz: 'Jingalak sochlar, oy yorug‘i, musiqa va uzoq orzular.' },
+    status: { en: 'after midnight · dreaming abroad', uz: 'tun · xorij orzusi' },
+    quote: { en: '“Under quiet night skies, the world feels wide enough for every dream.”', uz: '“Tungi osmon ostida dunyo barcha orzularga yetgudek keng ko‘rinadi.”' },
+    track: 3,
+    sky: 'stars'
+  }
+};
+
+const I18N = {
+  navNotes: { en: 'Notes', uz: 'U haqida' },
+  navMusic: { en: 'Music', uz: 'Musiqa' },
+  navJourney: { en: 'Journey', uz: 'Yo‘l' },
+  navDesk: { en: 'SAT', uz: 'SAT' },
+  curlHint: { en: 'Brush or tap the curls — watch the smile wake up', uz: 'Jingalaklarga tegib ko‘ring — tabassum jonlanadi' },
+  mWalk: { en: 'Quiet Walk', uz: 'Sokin sayr' },
+  mStudy: { en: 'Study Desk', uz: 'Dars stoli' },
+  mSmile: { en: 'Warm Smile', uz: 'Iliq tabassum' },
+  mStar: { en: 'Starlit', uz: 'Tungi osmon' },
+  heroListenPlay: { en: '♫ Play her mood', uz: '♫ Kayfiyat musiqasi' },
+  heroListenPause: { en: '❚❚ Pause sound', uz: '❚❚ Musiqani to‘xtatish' },
+  heroCta2: { en: 'See the flight path', uz: 'Orzu yo‘li' },
+
+  s1Eye: { en: '01 · Field Notes', uz: '01 · Kuzatuvlar' },
+  s1Title: { en: 'A quiet portrait, no clichés', uz: 'Ortiqcha gaplarsiz, o‘zi haqida' },
+  s1Lead: { en: 'Not a standard resume — five small observations that describe Go‘zalxon better than bullet points ever could.', uz: 'Oddiy rezyume emas — Go‘zalxonni quruq ro‘yxatdan ko‘ra aniqroq tasvirlaydigan 5 ta kichik kuzatuv.' },
+  dosTitle: { en: 'Quiet Profile', uz: 'Qisqa profil' },
+  fCity: { en: 'City', uz: 'Shahar' },
+  vCity: { en: 'Urgench', uz: 'Urganch' },
+  fLang: { en: 'Languages', uz: 'Tillar' },
+  vLang: { en: 'English · Uzbek', uz: 'Ingliz · O‘zbek' },
+  fPrep: { en: 'Preparing', uz: 'Tayyorgarlik' },
+  fDream: { en: 'Dream', uz: 'Orzu' },
+  vDream: { en: 'Abroad', uz: 'Xorij' },
+  fRule: { en: 'Prefers', uz: 'Afzal ko‘radi' },
+  vRule: { en: 'Quiet skies & music', uz: 'Sokin osmon va musiqa' },
+
+  s2Eye: { en: '02 · Soundtrack', uz: '02 · Musiqa' },
+  s2Title: { en: 'Music for quiet roads', uz: 'Sokin yo‘llar uchun musiqa' },
+  s2Lead: { en: 'Four soft ambient pieces synthesized live in your browser — pick one to match her mood while scrolling or studying.', uz: 'Brauzerning o‘zida yaratiladigan 4 ta mayin kompozitsiya — o‘qish yoki sayr kayfiyatiga moslab tinglang.' },
+  volLbl: { en: 'VOL', uz: 'OVOZ' },
+  ready: { en: 'READY', uz: 'TAYYOR' },
+  playing: { en: 'NOW PLAYING', uz: 'IJRO ETILMOQDA' },
+
+  s3Eye: { en: '03 · Journey', uz: '03 · Ta’lim va orzu' },
+  s3Title: { en: 'One boarding pass in progress', uz: 'Tayyorlanayotgan chipta' },
+  s3Lead: { en: 'From Urgench to a university abroad — scroll down and watch the paper plane follow its curly route.', uz: 'Urganchdan xorijdagi universitet sari — sahifani pastga suring va qog‘oz samolyot uchishini kuzating.' },
+  pPass: { en: 'Passenger', uz: 'Yo‘lovchi' },
+  pSchool: { en: 'Current Lyceum', uz: 'Ta’lim joyi' },
+  vSchool: { en: 'Academic Lyceum of UrSU', uz: 'UrDU akademik litseyi' },
+  pMajor: { en: 'Track', uz: 'Yo‘nalish' },
+  vMajor: { en: 'Foreign Languages (English)', uz: 'Xorijiy til (ingliz tili)' },
+  pSeat: { en: 'Seat', uz: 'O‘rindiq' },
+  vSeat: { en: '01A · Window (solo)', uz: '01A · Oyna yonida (yolg‘iz)' },
+  pGate: { en: 'Next Gate', uz: 'Keyingi bosqich' },
+  pDate: { en: 'Class of 2026–2027', uz: '2026–2027 o‘quv yili' },
+
+  s4Eye: { en: '04 · Strengths', uz: '04 · Mahoratlar' },
+  s4Title: { en: 'What makes her sharp', uz: 'Uni ajratib turadigan jihatlar' },
+  s4Lead: { en: 'Tap any note to read the quiet story behind it.', uz: 'Istalgan birini bosing — ortidagi kichik izohni ko‘rasiz.' },
+
+  s5Eye: { en: '05 · The Quiet Desk', uz: '05 · Sokin dars stoli' },
+  s5Title: { en: 'SAT warm-up & focus timer', uz: 'SAT mashqi va sokin taymer' },
+  s5Lead: { en: 'Three classic quick SAT sparks for a smart mind, paired with a calm silent study timer.', uz: 'Aqlli miya uchun 3 ta qisqa SAT savoli va sokin dars taymeri.' },
+  timerEye: { en: 'Silent Focus', uz: 'Sokin diqqat' },
+  timerReady: { en: 'ready', uz: 'tayyor' },
+  timerRun: { en: 'focusing', uz: 'diqqatda' },
+  timerDone: { en: 'done', uz: 'yakunlandi' },
+  timerStart: { en: 'Start', uz: 'Boshlash' },
+  timerPause: { en: 'Pause', uz: 'Pauza' },
+  timerReset: { en: 'Reset', uz: 'Qayta' },
+  satReset: { en: 'Restart', uz: 'Qaytadan' },
+  satNext: { en: 'Next →', uz: 'Keyingisi →' },
+  satFinish: { en: 'Finish', uz: 'Tugatish' },
+
+  cTitle: { en: 'One quiet note for Go‘zalxon', uz: 'Go‘zalxon uchun kichik eslatma' },
+  cSub: { en: 'Just curly confetti and honest words.', uz: 'Faqat jingalak konfetti va samimiy so‘zlar.' },
+  giftBtn: { en: 'Open a quiet note', uz: 'Eslatmani ochish' },
+  creator: { en: 'Site creator', uz: 'Sayt muallifi' }
+};
+
+const NOTES = [
+  { n: '01', wide: true, t: { en: 'Walks alone — peacefully', uz: 'Yolg‘iz yuradi — xotirjam' }, d: { en: 'Not because she has nowhere to be, but because silence feels like home. Independent, unhurried, and completely comfortable in her own company.', uz: 'Atrofda odam kamligi uchun emas, sokinlik unga qulay bo‘lgani uchun. Mustaqil, shoshmaydigan va o‘z olamida xotirjam.' } },
+  { n: '02', t: { en: 'That unforgettable smile', uz: 'Unutib bo‘lmaydigan tabassum' }, d: { en: 'Quiet most of the time, which makes her smile feel even warmer — effortless, genuine, and impossible to forget.', uz: 'Ko‘pincha sokin yuradi, shuning uchun kulgusi yanada samimiy, iliq va xotirada qoladigan.' } },
+  { n: '03', t: { en: 'Smart & observant', uz: 'Aqlli va sinchkov' }, d: { en: 'Fast learner, sharp with words and numbers, and steadily preparing for the SAT with calm discipline.', uz: 'Tez o‘rganadi, so‘z va raqamlarda kuchli, SAT’ga sokin intizom bilan tayyorlanmoqda.' } },
+  { n: '04', t: { en: 'Signature curls', uz: 'O‘ziga xos jingalak sochlar' }, d: { en: 'Playful spirals against a calm character — the crown right at the top of this page moves just like them.', uz: 'Sokin xarakteriga yarashgan chiroyli jingalaklar — sahifa boshidagi toj ham aynan shunga atalgan.' } },
+  { n: '05', t: { en: 'Skip the clichés', uz: 'Ortiqcha bezaklarsiz' }, d: { en: 'Quiet twilight skies, good music, crisp notebooks, and a window seat heading somewhere new — simple things suit her best.', uz: 'Sokin kechki osmon, yaxshi musiqa, toza daftarlar va yangi shaharga olib boruvchi oyna yonidagi joy — eng sodda narsalar unga yarashadi.' } }
+];
+
+const TRACKS = [
+  { key: 'walk',    mood: 'walk',    title: { en: 'Evening Solo Walk', uz: 'Kechki sokin sayr' }, desc: { en: 'Soft misty chords & cool breeze', uz: 'Mayin akkordlar va salqin shabada' } },
+  { key: 'study',   mood: 'study',   title: { en: 'Library Silence', uz: 'Kutubxona sukunati' }, desc: { en: 'Warm lo-fi keys for SAT focus', uz: 'SAT darsi uchun iliq lo-fi ohang' } },
+  { key: 'smile',   mood: 'smile',   title: { en: 'A Quiet Smile', uz: 'Mayin tabassum' }, desc: { en: 'Gentle golden-hour chimes', uz: 'Oltin soat mayin sadolari' } },
+  { key: 'starlit', mood: 'starlit', title: { en: 'After Midnight, Urgench', uz: 'Tun, Urganch osmoni' }, desc: { en: 'Moonlit pad & distant horizons', uz: 'Oy yorug‘i va uzoq orzular' } }
+];
+
+const SKILLS = [
+  { en: 'SAT Prep', uz: 'SAT tayyorgarlik', note: { en: 'One focused section closer to a boarding pass abroad.', uz: 'Har bir sokin mashq xorijdagi chiptaga bir qadam yaqinroq.' } },
+  { en: 'Fast learning', uz: 'Tez o‘rganish', note: { en: 'New topics click quietly — no fuss, just sharp curiosity.', uz: 'Yangi mavzularni shovqinsiz va tez ilg‘ab oladi.' } },
+  { en: 'English', uz: 'Ingliz tili', note: { en: 'The bridge between Urgench and every city she plans to see.', uz: 'Urganch va ko‘rishni istagan har bir shahar o‘rtasidagi ko‘prik.' } },
+  { en: 'Maths', uz: 'Matematika', note: { en: 'Logic feels comforting when everything around goes quiet.', uz: 'Atrof tinchiganida mantiq va raqamlar eng tushunarli tilga aylanadi.' } },
+  { en: 'Creativity', uz: 'Ijodkorlik', note: { en: 'Sees subtle details and quiet beauty most people walk right past.', uz: 'Boshqalar payqamay o‘tadigan nozik go‘zallikni sezadi.' } },
+  { en: 'Computer literacy', uz: 'Kompyuter savodxonligi', note: { en: 'Comfortable building, searching, and figuring things out solo.', uz: 'Kerakli narsani mustaqil izlab topish va tushunish qo‘lidan keladi.' } },
+  { en: 'Calm focus', uz: 'Sokin diqqat', note: { en: 'Her rarest skill — staying steady while everyone else rushes.', uz: 'Eng noyob mahorati — hamma shoshilganda ham xotirjam qola olish.' } }
+];
+
+const SAT_QS = [
+  {
+    tag: 'MATH · ALGEBRA',
+    q: { en: 'If 3x − 7 = 2x + 5, what is the value of x + 4?', uz: 'Agar 3x − 7 = 2x + 5 bo‘lsa, x + 4 nechaga teng?' },
+    opts: ['12', '14', '16', '20'],
+    ans: 2,
+    exp: { en: 'Nice catch — x = 12, and the classic SAT twist asks for x + 4 = 16.', uz: 'Ajoyib — x = 12, lekin SAT uslubida x + 4 so‘ralgan: 16.' }
+  },
+  {
+    tag: 'READING · VOCABULARY',
+    q: { en: '“Her measured calm made the loudest argument fade.” What does “measured” most nearly mean?', uz: '“Her measured calm made the loudest argument fade.” Gapdagi “measured” so‘ziga eng yaqin ma’no qaysi?' },
+    opts: ['Hasty and rushed', 'Composed and thoughtful', 'Uncertain and shy', 'Loud and dramatic'],
+    ans: 1,
+    exp: { en: 'Exact match — composed, calm, and deliberate.', uz: 'To‘g‘ri — bosiq, o‘ylangan va xotirjam ma’nosida.' }
+  },
+  {
+    tag: 'MATH · RATIO',
+    q: { en: 'She solves 4 SAT problems every 6 minutes. At the same pace, how many does she solve in 45 minutes?', uz: 'U 6 daqiqada 4 ta SAT masalasini yechadi. Shu sur’atda 45 daqiqada nechta yechadi?' },
+    opts: ['24', '28', '30', '36'],
+    ans: 2,
+    exp: { en: '4 / 6 = 2/3 per minute → 45 × (2/3) = 30. Smooth.', uz: '4 / 6 = daqiqasiga 2/3 → 45 × (2/3) = 30. Zo‘r!' }
+  }
+];
+
+const WISHES = {
+  en: [
+    'May your quiet walks always feel light, safe, and full of good thoughts.',
+    'Keep the smile that doesn’t try too hard — it’s already the best thing in the room.',
+    'One day soon, your Urgench → Abroad ticket won’t be a sketch on a webpage.',
+    'Your SAT score is going to reward every silent hour you gave to it.',
+    'Clear skies and good music suit you far better than any cliché gift ever could.',
+    'Walking alone is a superpower when your own mind is such good company.',
+    'Stay curly, stay curious, and never shrink your dreams to fit a small room.',
+    'The right places abroad are going to feel lucky the day you arrive.'
+  ],
+  uz: [
+    'Sokin sayrlaring doim yengil, xotirjam va yaxshi o‘ylarga to‘la bo‘lsin.',
+    'Ortiqcha urinishsiz chiqadigan tabassumingni asra — u shundayligicha eng go‘zali.',
+    'Tez orada Urganch → Xorij chiptasi saytdagi rasm emas, haqiqatga aylanadi.',
+    'SAT natijang sen ajratgan har bir sokin soatni albatta oqlaydi.',
+    'Ochiq osmon va yaxshi musiqa senga har qanday odatiy sovg‘adan ko‘proq yarashadi.',
+    'O‘z fikrlaring bilan tinch bo‘lsang, yolg‘iz yurish — haqiqiy kuch.',
+    'Jingalak sochlaringdek erkin, qiziquvchan bo‘l va orzularingni hech qachon kichraytirma.',
+    'Xorijdagi eng yaxshi maskanlar sen borgan kuni bundan juda omadli bo‘ladi.'
+  ]
+};
+
+/* ---------- State ---------- */
+let lang = 'en'; // default English as requested
+let mood = 'walk';
+let trackIdx = 0;
+let playing = false;
+let wishIdx = -1;
+let satIdx = 0, satScore = 0, satAnswered = [false, false, false], satPicked = false;
+let skillIdx = 0;
+
+try {
+  const sl = localStorage.getItem('gz-lang3');
+  if (sl === 'uz' || sl === 'en') lang = sl;
+  const sm = localStorage.getItem('gz-mood');
+  if (sm && MOODS[sm]) mood = sm;
+} catch (e) {}
+
+/* ---------- Ambient Sky Canvas ---------- */
+const skyCv = $('#skyCanvas'), skyCtx = skyCv.getContext('2d');
+let particles = [];
+function resizeSky() {
+  const dpr = Math.min(2, devicePixelRatio || 1);
+  skyCv.width = Math.round(innerWidth * dpr);
+  skyCv.height = Math.round(innerHeight * dpr);
+  skyCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  particles = Array.from({ length: 46 }, () => ({
+    x: Math.random() * innerWidth,
+    y: Math.random() * innerHeight,
+    r: 0.8 + Math.random() * 2.2,
+    vy: 0.12 + Math.random() * 0.25,
+    vx: (Math.random() - 0.5) * 0.14,
+    ph: Math.random() * 6.28
+  }));
 }
-// Tepadagi gajaklar
-for(let i=0;i<52;i++){const a=Math.PI*(1.03+.94*i/51),r=118+rnd()*30;
-  add(a,r,Math.cos(a)*(26+rnd()*30),Math.sin(a)*(22+rnd()*22)+14,9+rnd()*6,2+rnd(),3+rnd()*2.5)}
-// Tashqi momiq qatlam
-for(let i=0;i<30;i++){const a=Math.PI*(1.05+.9*i/29),r=138+rnd()*22;
-  add(a,r,Math.cos(a)*(20+rnd()*26),Math.sin(a)*(16+rnd()*20)+22,10+rnd()*7,1.6+rnd(),2.5+rnd()*2.5)}
-// Yonlarga tushgan uzun jingalaklar
-for(const side of[-1,1])for(let i=0;i<13;i++){
-  const a=side<0?Math.PI*(1.22-.34*rnd()):Math.PI*(-.22+.34*rnd()),r=116+rnd()*46;
-  add(a,r,side*(8+rnd()*46),105+rnd()*120,11+rnd()*7,3+rnd()*2,3+rnd()*2.5)}
-function draw(c){
-  const L=1+c.s,n=Math.round(c.turns*22);let d='';
-  const len=Math.hypot(c.dx,c.dy),ux=c.dx/len,uy=c.dy/len;
-  for(let i=0;i<=n;i++){const t=i/n,q=t*c.turns*6.283,A=c.amp*Math.min(1,.25+t*2)/(1+c.s*.5),
-    side=Math.sin(q)*A,along=(Math.cos(q)-1)*A*.75,sway=c.s*28*t*t*Math.sin(c.ph),
-    x=c.x+c.dx*t*L-uy*side+ux*along+sway,y=c.y+c.dy*t*L+ux*side+uy*along;
-    d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
-  c.p.setAttribute('d',d);
+resizeSky();
+addEventListener('resize', resizeSky);
+function skyFrame(t) {
+  skyCtx.clearRect(0, 0, innerWidth, innerHeight);
+  const mode = MOODS[mood].sky;
+  const col = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
+  skyCtx.fillStyle = col;
+  for (const p of particles) {
+    if (!reduced) {
+      if (mode === 'stars') {
+        p.ph += 0.015;
+      } else {
+        p.y -= p.vy * (mode === 'warm' ? 0.9 : 0.45);
+        p.x += p.vx;
+        if (p.y < -8) { p.y = innerHeight + 8; p.x = Math.random() * innerWidth; }
+        if (p.x < -8) p.x = innerWidth + 8;
+        if (p.x > innerWidth + 8) p.x = -8;
+      }
+    }
+    const alpha = mode === 'stars'
+      ? 0.18 + 0.45 * Math.abs(Math.sin(p.ph))
+      : mode === 'desk' ? 0.09 : 0.16;
+    skyCtx.globalAlpha = alpha;
+    skyCtx.beginPath();
+    skyCtx.arc(p.x, p.y, mode === 'stars' ? p.r * 0.85 : p.r * 1.4, 0, 6.283);
+    skyCtx.fill();
+  }
+  skyCtx.globalAlpha = 1;
+  if (!reduced) requestAnimationFrame(skyFrame);
 }
-list.forEach(draw);
-if(still)return;
-let running=false;
-function tick(){let live=false;
-  for(const c of list){if(Math.abs(c.s)<.002&&Math.abs(c.v)<.002){if(c.s){c.s=0;draw(c)}continue}
-    c.v+=-c.s*.09;c.v*=.93;c.s+=c.v;draw(c);live=true}
-  running=live;if(live)requestAnimationFrame(tick)}
-function kick(c,f){c.v=Math.max(-.07,Math.min(.07,c.v+f));if(!running){running=true;requestAnimationFrame(tick)}}
-function touch(e){const m=svg.getScreenCTM();if(!m)return;const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());
-  for(const c of list){const d=Math.hypot(c.x+c.dx*.6-pt.x,c.y+c.dy*.6-pt.y);if(d<60&&Math.abs(c.s)<.08)kick(c,.045*(1-d/60))}}
-svg.addEventListener('pointermove',touch);svg.addEventListener('pointerdown',touch);
-// Ochilganda bir marta sakraydi
-list.forEach((c,i)=>{c.s=-.45;draw(c);setTimeout(()=>kick(c,.01),120+i*9)});
+requestAnimationFrame(skyFrame);
+
+/* ---------- Interactive Springy Curls ---------- */
+const NS = 'http://www.w3.org/2000/svg', gStrands = $('#strands'), curlSvg = $('#curls');
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const curls = [];
+function getCurlPalette() {
+  const cs = getComputedStyle(document.documentElement);
+  return ['--curl1', '--curl2', '--curl3', '--curl4', '--curl5'].map(v => cs.getPropertyValue(v).trim());
+}
+function addCurl(a, r, dx, dy, amp, turns, w) {
+  const x = 300 + Math.cos(a) * r, y = 224 + Math.sin(a) * r;
+  const p = document.createElementNS(NS, 'path');
+  p.setAttribute('class', 'strand');
+  p.setAttribute('stroke-width', w);
+  gStrands.appendChild(p);
+  curls.push({ p, x, y, dx, dy, amp, turns, s: 0, v: 0, ph: rnd() * 6.28, ci: Math.floor(rnd() * 5) });
+}
+for (let i = 0; i < 50; i++) {
+  const a = Math.PI * (1.03 + 0.94 * i / 49), r = 116 + rnd() * 28;
+  addCurl(a, r, Math.cos(a) * (25 + rnd() * 28), Math.sin(a) * (20 + rnd() * 22) + 14, 9 + rnd() * 6, 2 + rnd(), 2.8 + rnd() * 2.4);
+}
+for (let i = 0; i < 26; i++) {
+  const a = Math.PI * (1.05 + 0.9 * i / 25), r = 136 + rnd() * 20;
+  addCurl(a, r, Math.cos(a) * (18 + rnd() * 24), Math.sin(a) * (15 + rnd() * 19) + 20, 10 + rnd() * 6, 1.6 + rnd(), 2.4 + rnd() * 2.2);
+}
+for (const side of [-1, 1]) {
+  for (let i = 0; i < 12; i++) {
+    const a = side < 0 ? Math.PI * (1.22 - 0.34 * rnd()) : Math.PI * (-0.22 + 0.34 * rnd()), r = 114 + rnd() * 44;
+    addCurl(a, r, side * (10 + rnd() * 44), 100 + rnd() * 114, 10.5 + rnd() * 6.5, 3 + rnd() * 1.9, 2.8 + rnd() * 2.3);
+  }
+}
+function recolorCurls() {
+  const pal = getCurlPalette();
+  curls.forEach(c => c.p.setAttribute('stroke', pal[c.ci % pal.length]));
+}
+function drawCurl(c) {
+  const L = 1 + c.s, n = Math.round(c.turns * 20); let d = '';
+  const len = Math.hypot(c.dx, c.dy), ux = c.dx / len, uy = c.dy / len;
+  for (let i = 0; i <= n; i++) {
+    const t = i / n, q = t * c.turns * 6.283, A = c.amp * Math.min(1, 0.25 + t * 2) / (1 + c.s * 0.5);
+    const side = Math.sin(q) * A, along = (Math.cos(q) - 1) * A * 0.75, sway = c.s * 26 * t * t * Math.sin(c.ph);
+    const x = c.x + c.dx * t * L - uy * side + ux * along + sway, y = c.y + c.dy * t * L + ux * side + uy * along;
+    d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+  }
+  c.p.setAttribute('d', d);
+}
+recolorCurls();
+curls.forEach(drawCurl);
+let curlRun = false, smileTimer = 0;
+function curlTick() {
+  let live = false;
+  for (const c of curls) {
+    if (Math.abs(c.s) < 0.002 && Math.abs(c.v) < 0.002) { if (c.s) { c.s = 0; drawCurl(c); } continue; }
+    c.v += -c.s * 0.09; c.v *= 0.93; c.s += c.v; drawCurl(c); live = true;
+  }
+  curlRun = live;
+  if (live) requestAnimationFrame(curlTick);
+}
+function kickCurl(c, f) {
+  c.v = Math.max(-0.07, Math.min(0.07, c.v + f));
+  if (!curlRun) { curlRun = true; requestAnimationFrame(curlTick); }
+}
+function touchCurls(e) {
+  if (reduced) return;
+  const m = curlSvg.getScreenCTM(); if (!m) return;
+  const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse());
+  let hit = false;
+  for (const c of curls) {
+    const d = Math.hypot(c.x + c.dx * 0.6 - pt.x, c.y + c.dy * 0.6 - pt.y);
+    if (d < 62 && Math.abs(c.s) < 0.09) { kickCurl(c, 0.042 * (1 - d / 62)); hit = true; }
+  }
+  if (hit) {
+    curlSvg.classList.add('smiling');
+    clearTimeout(smileTimer);
+    smileTimer = setTimeout(() => curlSvg.classList.remove('smiling'), 1100);
+  }
+}
+curlSvg.addEventListener('pointermove', touchCurls);
+curlSvg.addEventListener('pointerdown', touchCurls);
+if (!reduced) {
+  curls.forEach((c, i) => { c.s = -0.36; drawCurl(c); setTimeout(() => kickCurl(c, 0.01), 100 + i * 7); });
+}
+
+/* ---------- Soft Ambient Web Audio Engine (no harsh beeps!) ---------- */
+let actx = null, master = null, lp = null, delay = null, fb = null, seqTimer = null, step = 0, vol = 0.58;
+const CHORDS = {
+  // Warm lush voicings (Hz)
+  walk:    [[220, 261.63, 329.63, 392.00, 493.88], [174.61, 220, 261.63, 329.63], [196.00, 246.94, 293.66, 392.00], [164.81, 196.00, 246.94, 293.66]],
+  study:   [[261.63, 329.63, 392.00, 493.88], [220, 261.63, 329.63, 392.00], [174.61, 220, 261.63, 329.63], [196.00, 246.94, 349.23, 440.00]],
+  smile:   [[293.66, 369.99, 440.00, 554.37], [246.94, 293.66, 369.99, 440.00], [196.00, 246.94, 293.66, 369.99], [220.00, 277.18, 329.63, 440.00]],
+  starlit: [[196.00, 233.08, 293.66, 349.23], [155.56, 196.00, 233.08, 293.66], [174.61, 207.65, 261.63, 311.13], [130.81, 155.56, 196.00, 233.08]]
+};
+function ensureAudio() {
+  if (!actx) {
+    const C = window.AudioContext || window.webkitAudioContext;
+    if (!C) return false;
+    actx = new C();
+    master = actx.createGain(); master.gain.value = 0;
+    lp = actx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1100; lp.Q.value = 0.7;
+    delay = actx.createDelay(1.0); delay.delayTime.value = 0.36;
+    fb = actx.createGain(); fb.gain.value = 0.28;
+    lp.connect(master);
+    lp.connect(delay); delay.connect(fb); fb.connect(delay); delay.connect(master);
+    master.connect(actx.destination);
+  }
+  if (actx.state === 'suspended') actx.resume().catch(() => {});
+  return true;
+}
+function softNote(freq, start, dur, amp, wave = 'sine') {
+  if (!actx) return;
+  const o = actx.createOscillator(), g = actx.createGain();
+  o.type = wave; o.frequency.setValueAtTime(freq, start);
+  g.gain.setValueAtTime(0.0001, start);
+  g.gain.exponentialRampToValueAtTime(amp, start + Math.min(0.45, dur * 0.22));
+  g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+  o.connect(g); g.connect(lp);
+  o.start(start); o.stop(start + dur + 0.05);
+}
+function scheduleAmbient() {
+  if (!playing || !actx) return;
+  const tr = TRACKS[trackIdx];
+  const prog = CHORDS[tr.key] || CHORDS.walk;
+  const chord = prog[step % prog.length];
+  const now = actx.currentTime + 0.03;
+  const barDur = tr.key === 'study' ? 3.2 : tr.key === 'starlit' ? 4.4 : tr.key === 'smile' ? 3.0 : 3.8;
+  lp.frequency.setTargetAtTime(tr.key === 'smile' ? 1450 : tr.key === 'starlit' ? 860 : 1080, now, 0.25);
+
+  // warm pad chord
+  chord.forEach((f, idx) => {
+    softNote(f * 0.5, now + idx * 0.09, barDur * 0.96, 0.042, 'sine');
+    if (idx > 0) softNote(f, now + idx * 0.14, barDur * 0.72, 0.018, 'triangle');
+  });
+  // gentle melody sparkle
+  const sparkle = tr.key === 'smile' ? 4 : tr.key === 'study' ? 3 : 2;
+  for (let i = 0; i < sparkle; i++) {
+    const f = chord[(step + i) % chord.length] * (i % 2 === 0 ? 2 : 1);
+    softNote(f, now + 0.35 + i * (barDur / (sparkle + 0.5)), 1.6, tr.key === 'smile' ? 0.022 : 0.014, 'sine');
+  }
+  step++;
+  seqTimer = setTimeout(scheduleAmbient, barDur * 1000);
+}
+function startMusic() {
+  if (!ensureAudio()) return;
+  clearTimeout(seqTimer);
+  playing = true; step = 0;
+  master.gain.cancelScheduledValues(actx.currentTime);
+  master.gain.setTargetAtTime(vol * 0.85, actx.currentTime, 0.25);
+  scheduleAmbient();
+  updateMusicUI();
+  startWave();
+}
+function stopMusic() {
+  playing = false;
+  clearTimeout(seqTimer);
+  if (actx && master) master.gain.setTargetAtTime(0.0001, actx.currentTime, 0.18);
+  updateMusicUI();
+}
+function toggleMusic() { playing ? stopMusic() : startMusic(); }
+function selectTrack(idx, autoPlay = true) {
+  trackIdx = (idx + TRACKS.length) % TRACKS.length;
+  if (playing) {
+    clearTimeout(seqTimer); step = 0; scheduleAmbient();
+  } else if (autoPlay) {
+    startMusic();
+  }
+  updateMusicUI();
+}
+function playChime() {
+  if (!ensureAudio()) return;
+  const now = actx.currentTime + 0.02;
+  const prev = master.gain.value;
+  master.gain.setTargetAtTime(Math.max(prev, vol * 0.7), now, 0.05);
+  [523.25, 659.25, 783.99].forEach((f, i) => softNote(f, now + i * 0.18, 1.5, 0.06, 'sine'));
+  if (!playing) setTimeout(() => { if (!playing && master) master.gain.setTargetAtTime(0.0001, actx.currentTime, 0.25); }, 1800);
+}
+
+/* gentle wave canvas */
+const wCv = $('#wave'), wCtx = wCv.getContext('2d');
+let wRaf = 0;
+function drawWave(now = 0) {
+  wRaf = 0;
+  const w = wCv.clientWidth || 300, h = wCv.clientHeight || 54, dpr = Math.min(2, devicePixelRatio || 1);
+  if (wCv.width !== Math.round(w * dpr) || wCv.height !== Math.round(h * dpr)) { wCv.width = Math.round(w * dpr); wCv.height = Math.round(h * dpr); }
+  wCtx.setTransform(dpr, 0, 0, dpr, 0, 0); wCtx.clearRect(0, 0, w, h);
+  const col = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
+  const bars = 38, bw = w / bars;
+  wCtx.fillStyle = col;
+  for (let i = 0; i < bars; i++) {
+    const t = now / 420 + i * 0.38;
+    const amp = playing ? (0.24 + 0.56 * Math.abs(Math.sin(t) * Math.cos(t * 0.55 + i * 0.12))) : (0.12 + 0.06 * Math.sin(i * 0.5));
+    const bh = Math.max(4, amp * (h - 14));
+    wCtx.globalAlpha = playing ? 0.82 : 0.35;
+    wCtx.beginPath();
+    wCtx.roundRect(i * bw + bw * 0.25, (h - bh) / 2, Math.max(2.5, bw * 0.45), bh, 3);
+    wCtx.fill();
+  }
+  wCtx.globalAlpha = 1;
+  if (playing && !reduced) wRaf = requestAnimationFrame(drawWave);
+}
+function startWave() { if (!wRaf) wRaf = requestAnimationFrame(drawWave); }
+
+/* ---------- Paper Plane on Scroll ---------- */
+const route = $('#route'), plane = $('#plane'), skyBox = $('.sky'), routeLen = route.getTotalLength();
+let pWant = 0, pAt = 0, pFlying = false;
+function placePlane(t) {
+  const l = t * routeLen;
+  const a = route.getPointAtLength(Math.max(0, l - 2));
+  const b = route.getPointAtLength(Math.min(routeLen, l + 2));
+  const p = route.getPointAtLength(l);
+  plane.setAttribute('transform', `translate(${p.x} ${p.y}) rotate(${Math.atan2(b.y - a.y, b.x - a.x) * 57.2958})`);
+}
+function glide() {
+  pAt += (pWant - pAt) * 0.08;
+  placePlane(pAt);
+  pFlying = Math.abs(pWant - pAt) > 0.001;
+  if (pFlying) requestAnimationFrame(glide);
+}
+function updatePlane() {
+  const r = skyBox.getBoundingClientRect();
+  pWant = Math.max(0, Math.min(1, (innerHeight - r.top - r.height * 0.35) / (innerHeight * 0.65)));
+  if (reduced) { placePlane(1); return; }
+  if (!pFlying) { pFlying = true; requestAnimationFrame(glide); }
+}
+addEventListener('scroll', updatePlane, { passive: true });
+addEventListener('resize', updatePlane);
+placePlane(0); updatePlane();
+
+/* ---------- Curly Confetti ---------- */
+const pCv = $('#party'), pCtx = pCv.getContext('2d');
+let bits = [], partying = false;
+function burstConfetti(anchorEl) {
+  if (reduced) return;
+  const dpr = Math.min(2, devicePixelRatio || 1);
+  pCv.width = innerWidth * dpr; pCv.height = innerHeight * dpr;
+  pCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const cs = getComputedStyle(document.documentElement);
+  const cols = ['--confetti-1', '--confetti-2', '--confetti-3', '--confetti-4', '--confetti-5'].map(v => cs.getPropertyValue(v).trim());
+  const b = anchorEl.getBoundingClientRect();
+  for (let i = 0; i < 88; i++) {
+    const a = Math.random() * 6.283, v = 3 + Math.random() * 8.5;
+    bits.push({ x: b.left + b.width / 2, y: b.top + b.height / 2, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 5.5, r: 4.5 + Math.random() * 6.5, q: Math.random() * 6, w: (Math.random() - 0.5) * 0.25, c: cols[i % 5], life: 115 });
+  }
+  if (!partying) { partying = true; requestAnimationFrame(confettiLoop); }
+}
+function confettiLoop() {
+  pCtx.clearRect(0, 0, innerWidth, innerHeight);
+  bits = bits.filter(p => --p.life > 0);
+  for (const p of bits) {
+    p.vy += 0.19; p.vx *= 0.985; p.vy *= 0.985; p.x += p.vx; p.y += p.vy; p.q += p.w;
+    pCtx.save(); pCtx.translate(p.x, p.y); pCtx.rotate(p.q);
+    pCtx.globalAlpha = Math.min(1, p.life / 28);
+    pCtx.strokeStyle = p.c; pCtx.lineWidth = 2.8; pCtx.lineCap = 'round';
+    pCtx.beginPath();
+    for (let t = 0; t <= 24; t++) {
+      const u = t / 24 * 12.566, X = t / 24 * p.r * 2.8 + Math.cos(u) * p.r * 0.48, Y = Math.sin(u) * p.r * 0.58;
+      t ? pCtx.lineTo(X, Y) : pCtx.moveTo(X, Y);
+    }
+    pCtx.stroke(); pCtx.restore();
+  }
+  partying = bits.length > 0;
+  if (partying) requestAnimationFrame(confettiLoop); else pCtx.clearRect(0, 0, innerWidth, innerHeight);
+}
+
+/* ---------- SAT Warm-Up ---------- */
+function renderSAT() {
+  const item = SAT_QS[satIdx];
+  $('#satTag').textContent = item.tag;
+  $('#satDots').innerHTML = SAT_QS.map((_, i) => `<i class="${satAnswered[i] ? 'done' : ''}"></i>`).join('');
+  $('#satQ').textContent = item.q[lang];
+  $('#satOpts').innerHTML = item.opts.map((o, i) => `<button type="button" class="sat-opt" data-opt="${i}">${String.fromCharCode(65 + i)}. ${o}</button>`).join('');
+  $('#satFb').textContent = '';
+  $('#satScore').textContent = `${lang === 'uz' ? 'Natija' : 'Score'}: ${satScore}/${SAT_QS.length}`;
+  $('#satReset').textContent = I18N.satReset[lang];
+  $('#satNext').textContent = satIdx === SAT_QS.length - 1 ? I18N.satFinish[lang] : I18N.satNext[lang];
+  satPicked = false;
+}
+$('#satOpts').addEventListener('click', e => {
+  const btn = e.target.closest('[data-opt]');
+  if (!btn || satPicked) return;
+  satPicked = true;
+  const pick = +btn.dataset.opt, item = SAT_QS[satIdx], ok = pick === item.ans;
+  satAnswered[satIdx] = true;
+  if (ok) satScore++;
+  $$('.sat-opt').forEach((b, i) => {
+    b.disabled = true;
+    if (i === item.ans) b.classList.add('correct');
+    else if (i === pick) b.classList.add('wrong');
+  });
+  $('#satDots').innerHTML = SAT_QS.map((_, i) => `<i class="${satAnswered[i] ? 'done' : ''}"></i>`).join('');
+  $('#satScore').textContent = `${lang === 'uz' ? 'Natija' : 'Score'}: ${satScore}/${SAT_QS.length}`;
+  $('#satFb').textContent = (ok ? '✓ ' : '· ') + item.exp[lang];
+  if (ok && satScore === SAT_QS.length && satAnswered.every(Boolean)) burstConfetti($('#satTag'));
+});
+$('#satNext').onclick = () => {
+  if (satIdx < SAT_QS.length - 1) { satIdx++; renderSAT(); }
+  else {
+    const msg = satScore === SAT_QS.length
+      ? (lang === 'uz' ? '3/3 — xotirjam aql! Abroad chiptasi yaqinlashmoqda.' : '3/3 — sharp and calm. That boarding pass is getting closer.')
+      : (lang === 'uz' ? `${satScore}/3 — zo‘r mashq! Yana bir bor sinab ko‘rish mumkin.` : `${satScore}/3 — lovely warm-up. Ready for another calm round anytime.`);
+    $('#satFb').textContent = msg;
+    if (satScore === SAT_QS.length) burstConfetti($('#satNext'));
+  }
+};
+$('#satReset').onclick = () => { satIdx = 0; satScore = 0; satAnswered = [false, false, false]; renderSAT(); };
+
+/* ---------- Silent Study Timer ---------- */
+const CIRC = 326.73;
+let tTotal = 25 * 60, tLeft = 25 * 60, tInterval = 0, tRunning = false;
+function renderTimer() {
+  const m = Math.floor(tLeft / 60), s = tLeft % 60;
+  $('#timerText').textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  $('#ringFg').style.strokeDashoffset = (CIRC * (1 - tLeft / tTotal)).toFixed(2);
+  $('#timerState').textContent = tLeft === 0 ? I18N.timerDone[lang] : tRunning ? I18N.timerRun[lang] : I18N.timerReady[lang];
+  $('#timerToggle').textContent = tRunning ? I18N.timerPause[lang] : I18N.timerStart[lang];
+  $('#timerResetBtn').textContent = I18N.timerReset[lang];
+}
+function stopTimer() { tRunning = false; clearInterval(tInterval); tInterval = 0; renderTimer(); }
+$('#timerPresets').onclick = e => {
+  const b = e.target.closest('[data-min]'); if (!b) return;
+  $$('.tp').forEach(x => x.classList.toggle('active', x === b));
+  stopTimer(); tTotal = tLeft = (+b.dataset.min) * 60; renderTimer();
+};
+$('#timerToggle').onclick = () => {
+  if (tRunning) return stopTimer();
+  if (tLeft === 0) tLeft = tTotal;
+  tRunning = true; renderTimer();
+  tInterval = setInterval(() => {
+    tLeft = Math.max(0, tLeft - 1);
+    renderTimer();
+    if (tLeft === 0) { stopTimer(); playChime(); burstConfetti($('#timerText')); }
+  }, 1000);
+};
+$('#timerResetBtn').onclick = () => { stopTimer(); tLeft = tTotal; renderTimer(); };
+
+/* ---------- Render All UI ---------- */
+function renderNotes() {
+  $('#notesGrid').innerHTML = NOTES.map(x => `<article class="card note-card ${x.wide ? 'wide' : ''}"><span class="note-num">${x.n}</span><h3>${x.t[lang]}</h3><p>${x.d[lang]}</p></article>`).join('');
+}
+function renderSkills() {
+  $('#skillList').innerHTML = SKILLS.map((s, i) => `<li><button type="button" class="${i === skillIdx ? 'active' : ''}" data-sk="${i}">${s[lang]}</button></li>`).join('');
+  $('#skillWhisper').textContent = SKILLS[skillIdx].note[lang];
+}
+$('#skillList').addEventListener('click', e => {
+  const b = e.target.closest('[data-sk]'); if (!b) return;
+  skillIdx = +b.dataset.sk; renderSkills();
+  if (!reduced) b.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.12)' }, { transform: 'scale(.96)' }, { transform: 'scale(1)' }], { duration: 420 });
+});
+const MOOD_LABEL = { walk: 'mWalk', study: 'mStudy', smile: 'mSmile', starlit: 'mStar' };
+function renderTrackList() {
+  $('#trackList').innerHTML = TRACKS.map((t, i) => `<button type="button" class="t-item ${i === trackIdx ? 'active' : ''}" data-tr="${i}"><span class="t-idx">0${i + 1}</span><span class="t-info"><b>${t.title[lang]}</b><small>${t.desc[lang]}</small></span><span class="t-mood">${I18N[MOOD_LABEL[t.mood]][lang]}</span></button>`).join('');
+}
+$('#trackList').addEventListener('click', e => {
+  const b = e.target.closest('[data-tr]'); if (!b) return;
+  const idx = +b.dataset.tr;
+  selectTrack(idx, true);
+  setMood(TRACKS[idx].mood, false);
+});
+function updateMusicUI() {
+  const tr = TRACKS[trackIdx];
+  $('#playState').textContent = playing ? I18N.playing[lang] : I18N.ready[lang];
+  $('#trackTitle').textContent = tr.title[lang];
+  $('#trackDesc').textContent = tr.desc[lang];
+  $('#playToggle').textContent = playing ? '❚❚' : '▶';
+  $('#miniToggle').textContent = playing ? '❚❚' : '▶';
+  $('#navBars').classList.toggle('on', playing);
+  $('#disc').classList.toggle('spin', playing && !reduced);
+  $('#heroListenBtn').textContent = playing ? I18N.heroListenPause[lang] : I18N.heroListenPlay[lang];
+  $('#miniTrackName').textContent = tr.title[lang];
+  updateMiniPlayer();
+  renderTrackList();
+  if (!playing) drawWave();
+}
+let musicVisible = false;
+function updateMiniPlayer() {
+  $('#miniPlayer').classList.toggle('hide', !playing || musicVisible);
+}
+function applyMoodLabels() {
+  const m = MOODS[mood];
+  $('#heroTag').textContent = m.tag[lang];
+  $('#statusText').textContent = m.status[lang];
+  $('#moodQuote').textContent = m.quote[lang];
+  $$('.mood-pill').forEach(p => p.classList.toggle('active', p.dataset.mood === mood));
+}
+function setMood(m, syncTrack = true) {
+  if (!MOODS[m]) return;
+  mood = m;
+  document.documentElement.dataset.mood = m;
+  $('#metaTheme').setAttribute('content', MOODS[m].theme);
+  try { localStorage.setItem('gz-mood', m); } catch (e) {}
+  recolorCurls();
+  applyMoodLabels();
+  if (syncTrack) {
+    trackIdx = MOODS[m].track;
+    if (playing) { clearTimeout(seqTimer); step = 0; scheduleAmbient(); }
+    updateMusicUI();
+  }
+  drawWave();
+}
+function renderLang() {
+  document.documentElement.lang = lang;
+  $$('[data-i]').forEach(el => { const k = el.dataset.i; if (I18N[k]) el.textContent = I18N[k][lang]; });
+  $('#langBtn').textContent = lang === 'en' ? 'UZ' : 'EN';
+  $('#langBtn').setAttribute('aria-label', lang === 'en' ? 'Switch to Uzbek' : 'Switch to English');
+  $('#gift').textContent = I18N.giftBtn[lang];
+  applyMoodLabels();
+  renderNotes();
+  renderSkills();
+  renderSAT();
+  renderTimer();
+  updateMusicUI();
+  if (wishIdx >= 0) {
+    $('#wish').textContent = WISHES[lang][wishIdx];
+    $('#wishMeta').textContent = `${wishIdx + 1} / ${WISHES[lang].length}`;
+  }
+}
+
+/* ---------- Wire Controls ---------- */
+$('#langBtn').onclick = () => { lang = lang === 'en' ? 'uz' : 'en'; try { localStorage.setItem('gz-lang3', lang); } catch (e) {} renderLang(); };
+$('#moodStrip').onclick = e => { const b = e.target.closest('[data-mood]'); if (b) setMood(b.dataset.mood, true); };
+$('#navMusicBtn').onclick = toggleMusic;
+$('#heroListenBtn').onclick = toggleMusic;
+$('#playToggle').onclick = toggleMusic;
+$('#miniToggle').onclick = toggleMusic;
+$('#prevTrack').onclick = () => { selectTrack(trackIdx - 1, true); setMood(TRACKS[trackIdx].mood, false); };
+$('#nextTrack').onclick = () => { selectTrack(trackIdx + 1, true); setMood(TRACKS[trackIdx].mood, false); };
+$('#volRange').oninput = e => {
+  vol = (+e.target.value) / 100;
+  $('#volNum').textContent = e.target.value + '%';
+  if (actx && master && playing) master.gain.setTargetAtTime(vol * 0.85, actx.currentTime, 0.06);
+};
+$('#gift').onclick = () => {
+  wishIdx = (wishIdx + 1) % WISHES[lang].length;
+  $('#wish').textContent = WISHES[lang][wishIdx];
+  $('#wishMeta').textContent = `${wishIdx + 1} / ${WISHES[lang].length}`;
+  burstConfetti($('#gift'));
+  curlSvg.classList.add('smiling');
+  clearTimeout(smileTimer);
+  smileTimer = setTimeout(() => curlSvg.classList.remove('smiling'), 1500);
+};
+
+/* ---------- Observers ---------- */
+if ('IntersectionObserver' in window) {
+  const revIo = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) x.target.classList.add('in'); }), { threshold: 0.06 });
+  $$('.reveal').forEach(el => revIo.observe(el));
+  new IntersectionObserver(es => { musicVisible = es[0].isIntersecting; updateMiniPlayer(); }).observe($('#music'));
+  const navIo = new IntersectionObserver(es => {
+    es.forEach(x => { if (x.isIntersecting) $$('nav a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + x.target.id)); });
+  }, { rootMargin: '-38% 0px -52% 0px' });
+  $$('section[id]').forEach(s => navIo.observe(s));
+} else $$('.reveal').forEach(el => el.classList.add('in'));
+
+/* ---------- Init ---------- */
+setMood(mood, true);
+renderLang();
+drawWave();
 })();
 </script>
 </body>
